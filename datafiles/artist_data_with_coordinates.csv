@@ -245,7 +245,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 243,Gusttavo Lima,Male,Brazil,Portuguese,Sertanejo,Solo,2009,12324.9,10393.6,1924.7,8841.9,3483.0,2026-07-01,2026,True,"Presidente Olegário, Minas Gerais, Brazil",-18.41778; -46.41778,Presidente Olegário,Gusttavo Lima
 244,Eladio Carrion,Male,United States,Spanish,Hip-Hop,Solo,2017,12209.5,8937.9,3281.7,3226.5,8983.0,2026-07-01,2026,True,"Kansas City, Kansas, U.S.",39.10667; -94.67639,"Kansas City, Kansas",Eladio Carrión
 245,Grupo Firme,Male,Mexico,Spanish,Regional Mexican,Group,2014,12151.3,8589.8,3569.6,2705.2,9446.1,2026-07-01,2026,True,"Tijuana, Baja California, Mexico",32.52500; -117.03333,Tijuana,Grupo Firme
-246,Amitabh Bhattacharya,Male,India,Hindi,Filmi,Solo,2008,12136.7,8.4,12135.9,0.0,12136.7,2026-07-01,2026,True,,,,
+246,Amitabh Bhattacharya,Male,India,Hindi,Filmi,Solo,2008,12136.7,8.4,12135.9,0.0,12136.7,2026-07-01,2026,True,"Lucknow, Uttar Pradesh, India",26.850; 80.950,Lucknow,Amitabh Bhattacharya
 247,Alicia Keys,Female,United States,English,R&B,Solo,2001,12099.6,8350.5,3754.7,7341.3,4758.3,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,Alicia Keys
 248,Kesha,Female,United States,English,Pop,Solo,2009,12094.7,7821.4,4279.1,7189.4,4905.3,2026-07-01,2026,True,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Kesha
 249,LAUV,Male,United States,English,Pop,Solo,2015,11966.9,10802.2,1167.1,7423.0,4543.9,2026-07-01,2026,True,"San Francisco, California, U.S.",37.77750; -122.41639,San Francisco,Lauv
@@ -253,7 +253,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 251,Reik,Male,Mexico,Spanish,Latin,Group,2005,11853.7,9900.6,1953.1,5248.7,6605.0,2026-07-01,2026,True,"Mexicali, Baja California, Mexico",32.66333; -115.46778,Mexicali,Reik
 252,John Legend,Male,United States,English,R&B,Solo,2004,11821.6,7454.6,4369.1,5783.2,6038.4,2026-07-01,2026,True,"Springfield, Ohio, U.S.",39.92000; -83.77083,"Springfield, Ohio",John Legend
 253,Meghan Trainor,Female,United States,English,Pop,Solo,2009,11817.1,9731.6,2088.0,7684.3,4132.8,2026-07-01,2026,True,"Nantucket, Massachusetts, U.S.",41.28278; -70.09944,Nantucket,Meghan Trainor
-254,Lil Tecca,Male,United States,English,Hip-Hop,Solo,2017,11783.3,10687.5,1099.4,8809.8,2973.5,2026-07-01,2026,True,,,,
+254,Lil Tecca,Male,United States,English,Hip-Hop,Solo,2017,11783.3,10687.5,1099.4,8809.8,2973.5,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,Lil Tecca
 255,Lorde,Female,New Zealand,English,Pop,Solo,2012,11721.0,11036.0,689.0,10605.6,1115.4,2026-07-01,2026,True,"Takapuna, Auckland, New Zealand",-36.787; 174.772,Takapuna,Lorde
 256,MC Ryan SP,Male,Brazil,Portuguese,Hip-Hop,Solo,2019,11715.1,1404.1,10305.2,7.7,11707.4,2026-07-01,2026,True,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Kevin
 257,Chris Stapleton,Male,United States,English,Country,Solo,2015,11678.7,9802.2,1883.1,9721.8,1956.9,2026-07-01,2026,True,"Lexington, Kentucky, U.S.",38.04639; -84.49694,"Lexington, Kentucky",Chris Stapleton
@@ -276,7 +276,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 274,Oasis,Male,United Kingdom,English,Rock,Group,1994,11063.6,11073.6,0.0,11061.4,2.2,2026-07-01,2026,True,"Manchester, England",53.47944; -2.24528,Manchester,Oasis (band)
 275,Christina Aguilera,Female,United States,English,Pop,Solo,1999,11060.5,6055.9,5004.6,4661.1,6399.4,2026-07-01,2026,True,"New York City, US",40.7128; -74.0061,New York City,Christina Aguilera
 276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11056.2,0.0,11051.4,0.0,2026-07-01,2026,True,"Des Moines, Iowa, U.S.",41.59083; -93.62083,"Des Moines, Iowa",Slipknot (band)
-277,Irshad Kamil,Male,India,Hindi,Filmi,Solo,2004,11014.9,5793.9,5236.3,0.0,11014.9,2026-07-01,2026,True,,,,Main Vaapas Aaunga(soundtrack)
+277,Irshad Kamil,Male,India,Hindi,Filmi,Solo,2004,11014.9,5793.9,5236.3,0.0,11014.9,2026-07-01,2026,True,"Malerkotla, Punjab, India",30.5167; 75.8833,Malerkotla,Irshad Kamil
 278,Little Mix,Female,United Kingdom,English,Pop,Group,2011,10985.7,0.0,11024.9,6916.9,4068.8,2026-07-01,2026,True,"London, England",51.50722; -0.12750,London,Little Mix
 279,Beéle,Male,Colombia,Spanish,Reggaeton,Solo,2019,10974.0,9511.5,1474.2,3645.8,7328.2,2026-07-01,2026,True,"Barranquilla, Atlántico, Colombia",10.98333; -74.80194,Barranquilla,Beéle
 280,The Notorious B.I.G.,Male,United States,English,Hip-Hop,Solo,1993,10968.8,5006.4,5977.1,7034.7,3934.1,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,The Notorious B.I.G.
@@ -313,7 +313,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 311,Alessia Cara,Female,Canada,English,Pop,Solo,2015,10179.3,6431.1,3750.4,5420.2,4759.1,2026-07-01,2026,True,"Mississauga, Ontario, Canada",43.600; -79.650,Mississauga,Alessia Cara
 312,Vishal-Shekhar,Male,India,Hindi,Filmi,Group,1999,10165.0,8858.9,1312.6,6.7,10158.3,2026-07-01,2026,True,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Vishal–Shekhar
 313,Paulo Londra,Male,Argentina,Spanish,Hip-Hop,Solo,2017,10160.5,8082.0,2081.7,6415.1,3745.4,2026-07-01,2026,True,"Córdoba, Argentina",-31.417; -64.183,"Córdoba, Argentina",Paulo Londra
-314,La Arrolladora Banda El Limón De Rene Camacho,Male,Mexico,Spanish,Regional Mexican,Group,1997,10147.9,10065.9,89.1,9956.8,191.1,2026-07-01,2026,True,,,,Todo Depende de Ti
+314,La Arrolladora Banda El Limón De Rene Camacho,Male,Mexico,Spanish,Regional Mexican,Group,1997,10147.9,10065.9,89.1,9956.8,191.1,2026-07-01,2026,True,,,,
 315,Yeat,Male,United States,English,Hip-Hop,Solo,2015,10141.7,9084.2,1067.9,7696.5,2445.2,2026-07-01,2026,True,"Irvine, California, U.S.",33.66944; -117.82306,"Irvine, California",Yeat
 316,Matheus & Kauan,Male,Brazil,Portuguese,Sertanejo,Group,2010,10122.5,8138.6,1988.4,5614.2,4508.3,2026-07-01,2026,True,"Itapuranga, Goiás",-15.56194; -49.94889,Itapuranga,Matheus & Kauan
 317,Alok,Male,Brazil,Portuguese,EDM,Solo,2004,10115.7,9351.5,766.2,269.8,9845.9,2026-07-01,2026,True,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Alok (DJ)
