@@ -1,0 +1,497 @@
+Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
+0,Drake,"Toronto, Ontario, Canada",43.65250; -79.38167,Toronto,Drake (musician)
+1,Taylor Swift,"West Reading, Pennsylvania, US",40.33417; -75.94667,"West Reading, Pennsylvania",Taylor Swift
+2,Bad Bunny,"Bayamón, Puerto Rico",18.38000; -66.16333,"Bayamón, Puerto Rico",Bad Bunny
+3,The Weeknd,"Metropolitan Toronto, Ontario, Canada",43.7072; -79.3805,Metropolitan Toronto,The Weeknd
+4,Justin Bieber,"London, Ontario, Canada",42.98500; -81.24528,"London, Ontario",Justin Bieber
+5,Ariana Grande,"Boca Raton, Florida, U.S.",26.37778; -80.11389,"Boca Raton, Florida",Ariana Grande
+6,Travis Scott,"Houston, Texas, U.S.",29.75667; -95.36528,Houston,Travis Scott
+7,Kanye West,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Kanye West
+8,Ed Sheeran,"Halifax, West Yorkshire, England",53.725; -1.863,"Halifax, West Yorkshire",Ed Sheeran
+9,Eminem,"St. Joseph, Missouri, U.S.",39.75806; -94.83667,"St. Joseph, Missouri",Eminem
+10,Rihanna,"Saint Michael, Barbados",13.11806; -59.60306,"Saint Michael, Barbados",Rihanna
+11,Billie Eilish,"Los Angeles, California, US",34.050; -118.250,Los Angeles,Billie Eilish
+12,Bruno Mars,"Honolulu, Hawaii, U.S.",21.300; -157.850,Honolulu,Bruno Mars
+13,Kendrick Lamar,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Kendrick Lamar
+14,Post Malone,"Syracuse, New York, U.S.",43.04694; -76.14444,"Syracuse, New York",Post Malone
+15,J Balvin,"Medellín, Antioquia, Colombia",6.23083; -75.59056,Medellín,J Balvin
+16,Future,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Future (rapper)
+17,BTS,"Seoul, South Korea",37.56000; 126.99000,Seoul,BTS
+18,Ozuna,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Ozuna
+19,Coldplay,"London, England",51.50722; -0.12750,London,Coldplay
+20,Juice WRLD,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Juice Wrld
+21,Chris Brown,"Tappahannock, Virginia, U.S.",37.92222; -76.86306,"Tappahannock, Virginia",Chris Brown
+22,Nicki Minaj,"Port of Spain, Trinidad and Tobago",10.667; -61.517,Port of Spain,Nicki Minaj
+23,Lana Del Rey,"New York City, U.S.",40.7128; -74.0061,New York City,Lana Del Rey
+24,David Guetta,"Paris, France",48.8567; 2.3522,Paris,David Guetta
+25,Dua Lipa,"London, England",51.50722; -0.12750,London,Dua Lipa
+26,Daddy Yankee,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Daddy Yankee
+27,Rauw Alejandro,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Rauw Alejandro
+28,Anuel AA,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Anuel AA
+29,XXXTENTACION,"Plantation, Florida, U.S.",26.12444; -80.24944,"Plantation, Florida",XXXTentacion
+30,Imagine Dragons,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,Imagine Dragons
+31,Lil Wayne,"New Orleans, Louisiana, U.S.",29.9761; -90.0783,New Orleans,Lil Wayne
+32,21 Savage,"Plaistow, London, England",51.5243; 0.0245,"Plaistow, Newham",21 Savage
+33,SZA,"St. Louis, Missouri, US",38.62722; -90.19778,St. Louis,SZA
+34,Arijit Singh,"Jiaganj, West Bengal, India",24.23; 88.27,Jiaganj Azimganj,Arijit Singh
+35,Lady Gaga,"New York City, US",40.7128; -74.0061,New York City,Lady Gaga
+36,KAROL G,"Medellín, Antioquia, Colombia",6.23083; -75.59056,Medellín,Karol G
+37,Lil Baby,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Lil Baby
+38,Maroon 5,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Maroon 5
+39,Khalid,"Fort Stewart, Georgia, U.S.",31.88000; -81.60750,Fort Stewart,Khalid (singer)
+40,Beyoncé,"Houston, Texas, US",29.75667; -95.36528,Houston,Beyoncé
+41,Maluma,"Medellín, Antioquia, Colombia",6.23083; -75.59056,Medellín,Maluma
+42,Feid,"Medellín, Colombia",6.23083; -75.59056,Medellín,Feid
+43,Calvin Harris,"Dumfries, Scotland",55.070; -3.603,Dumfries,Calvin Harris
+44,Myke Towers,"Río Piedras, Puerto Rico",18.39556; -66.04583,"Río Piedras, Puerto Rico",Myke Towers
+45,Linkin Park,"Agoura Hills, California, U.S.",34.15333; -118.76167,"Agoura Hills, California",Linkin Park
+46,Peso Pluma,"Zapopan, Jalisco, Mexico",20.717; -103.400,Zapopan,Peso Pluma
+47,J. Cole,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,J. Cole
+48,Lil Uzi Vert,"Philadelphia, Pennsylvania, US",39.9528; -75.1636,Philadelphia,Lil Uzi Vert
+49,Sia,"Adelaide, South Australia",-34.92750; 138.60000,Adelaide,Sia
+50,Doja Cat,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Doja Cat
+51,Shakira,"Barranquilla, Atlántico, Colombia",10.98333; -74.80194,Barranquilla,Shakira
+52,Morgan Wallen,"Sneedville, Tennessee, U.S.",36.53194; -83.21417,"Sneedville, Tennessee",Morgan Wallen
+53,Young Thug,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Young Thug
+54,Farruko,"Bayamón, Puerto Rico",18.38000; -66.16333,"Bayamón, Puerto Rico",Farruko
+55,Shawn Mendes,"Toronto, Ontario, Canada",43.65250; -79.38167,Toronto,Shawn Mendes
+56,Harry Styles,"Redditch, Worcestershire, England",,,Harry Styles
+57,Queen,"London, England",51.50722; -0.12750,London,Queen (band)
+58,Sam Smith,"London, England",51.50722; -0.12750,London,Sam Smith
+59,One Direction,"London, England",51.50722; -0.12750,London,One Direction
+60,Metro Boomin,"St. Louis, Missouri, U.S.",38.62722; -90.19778,St. Louis,Metro Boomin
+61,Olivia Rodrigo,"Murrieta, California, U.S.",33.56944; -117.20250,"Murrieta, California",Olivia Rodrigo
+62,Adele,"London, England",51.50722; -0.12750,London,Adele
+63,Pritam,"Calcutta, West Bengal, India",22.5675; 88.37,Kolkata,Pritam Chakraborty
+64,Katy Perry,"Santa Barbara, California, U.S.",34.417; -119.700,"Santa Barbara, California",Katy Perry
+65,Gunna,"College Park, Georgia, U.S.",33.61750; -84.46750,"College Park, Georgia",Gunna (rapper)
+66,Arctic Monkeys,"Sheffield, England",53.38083; -1.47028,Sheffield,Arctic Monkeys
+67,Fuerza Regida,"San Bernardino, California, U.S.",34.10417; -117.29222,"San Bernardino, California",Fuerza Regida
+68,Junior H,"Cerano, Guanajuato, Mexico",21.017; -101.267,Guanajuato,Junior H
+69,"Tyler, The Creator","Hawthorne, California, U.S.",33.91722; -118.34861,"Hawthorne, California","Tyler, the Creator"
+70,Selena Gomez,"Grand Prairie, Texas, US",32.71528; -96.96611,"Grand Prairie, Texas",Selena Gomez
+71,Ty Dolla $ign,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Ty Dolla Sign
+72,The Beatles,"Liverpool, England",53.4072; -2.9917,Liverpool,The Beatles
+73,Pitbull,"Miami, Florida, U.S.",25.61058; -80.497099,"Miami-Dade County, Florida",Pitbull (rapper)
+74,Nicky Jam,"Lawrence, Massachusetts, U.S.",42.70694; -71.16361,"Lawrence, Massachusetts",Nicky Jam
+75,Playboi Carti,"Atlanta, Georgia, US",33.74889; -84.39000,Atlanta,Playboi Carti
+76,Halsey,"Edison, New Jersey, US",40.5274; -74.3933,"Edison, New Jersey",Halsey (singer)
+77,Wiz Khalifa,"Minot, North Dakota, U.S.",48.2376139; -101.2790056,"Minot, North Dakota",Wiz Khalifa
+78,Michael Jackson,"Gary, Indiana, US",41.59056; -87.34694,"Gary, Indiana",Michael Jackson
+79,Sabrina Carpenter,"Quakertown, Pennsylvania, US",40.44056; -75.34056,"Quakertown, Pennsylvania",Sabrina Carpenter
+80,Frank Ocean,"Long Beach, California, U.S.",33.76833; -118.19556,"Long Beach, California",Frank Ocean
+82,JAŸ-Z,"New York City, U.S.",40.7128; -74.0061,New York City,Jay-Z
+83,A$AP Rocky,"New York City, U.S.",40.7128; -74.0061,New York City,ASAP Rocky
+84,Miley Cyrus,"Franklin, Tennessee, U.S.",35.92917; -86.85750,"Franklin, Tennessee",Miley Cyrus
+85,The Chainsmokers,"New York City, U.S.",40.7128; -74.0061,New York City,The Chainsmokers
+86,Marshmello,"Philadelphia, Pennsylvania, U.S.",39.9528; -75.1636,Philadelphia,Marshmello
+87,Cardi B,"New York City, U.S.",40.7128; -74.0061,New York City,Cardi B
+88,Twenty One Pilots,"Columbus, Ohio, U.S.",39.96222; -83.00056,"Columbus, Ohio",Twenty One Pilots
+90,Arcángel,"New York City, New York, U.S.",40.7128; -74.0061,New York City,Arcángel
+91,Red Hot Chili Peppers,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Red Hot Chili Peppers
+92,Camila Cabello,"Cojímar, Habana del Este, Cuba",23.135; -82.394,Cojímar,Camila Cabello
+93,$uicideboy$,"New Orleans, Louisiana, U.S.",29.9761; -90.0783,New Orleans,Suicideboys
+94,OneRepublic,"Colorado Springs, Colorado, U.S.",38.85778; -104.60583,"Colorado Springs, Colorado",OneRepublic
+95,Avicii,"Stockholm, Sweden",59.32944; 18.06861,Stockholm,Avicii
+96,Diplo,"Tupelo, Mississippi, U.S.",34.25972; -88.72583,"Tupelo, Mississippi",Diplo
+97,Snoop Dogg,"Long Beach, California, U.S.",33.76833; -118.19556,"Long Beach, California",Snoop Dogg
+98,Romeo Santos,New York City,40.7128; -74.0061,New York City,Romeo Santos
+99,50 Cent,"New York City, U.S.",40.7128; -74.0061,New York City,50 Cent
+100,Natanael Cano,"Hermosillo, Sonora, Mexico",29.09889; -110.95417,Hermosillo,Natanael Cano
+101,YoungBoy Never Broke Again,"Baton Rouge, Louisiana, U.S.",30.44750; -91.17861,"Baton Rouge, Louisiana",YoungBoy Never Broke Again
+102,Mac Miller,"Pittsburgh, Pennsylvania, U.S.",40.43972; -79.97639,Pittsburgh,Mac Miller
+103,DaBaby,"Cleveland, Ohio, U.S.",41.4992; -81.6947,Cleveland,DaBaby
+104,Don Toliver,"Houston, Texas, U.S.",29.75667; -95.36528,Houston,Don Toliver
+105,Zach Bryan,"Yokosuka, Japan",35.281500; 139.672083,Yokosuka,Zach Bryan
+106,Kygo,Singapore,1.283; 103.833,Singapore,Kygo
+107,Sech,"Río Abajo, Panama",9.01944; -79.50139,Río Abajo,Sech (singer)
+108,The Neighbourhood,"Newbury Park, California, U.S.",34.18417; -118.90972,"Newbury Park, California",The Neighbourhood
+109,Quavo,"Athens, Georgia, U.S.",33.950; -83.383,"Athens, Georgia",Quavo
+110,Henrique & Juliano,"Palmeirópolis, Tocantins, Brazil",-13.067; -48.367,Palmeirópolis,Henrique & Juliano
+111,Luke Combs,"Huntersville, North Carolina, U.S.",35.40611; -80.87167,"Huntersville, North Carolina",Luke Combs
+112,Elton John,"Pinner, Middlesex, England",51.5932; -0.3894,Pinner,Elton John
+113,Manuel Turizo,"Montería, Córdoba, Colombia",8.750; -75.883,Montería,Manuel Turizo
+114,Trippie Redd,"Canton, Ohio, U.S.",40.79861; -81.37500,"Canton, Ohio",Trippie Redd
+115,Tate McRae,"Calgary, Alberta, Canada",51.0475; -114.0625,Calgary,Tate McRae
+116,Lil Peep,"Allentown, Pennsylvania, U.S.",40.60167; -75.47722,"Allentown, Pennsylvania",Lil Peep
+117,Metallica,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Metallica
+118,Don Omar,"Santurce, San Juan, Puerto Rico",18.44667; -66.06889,"Santurce, San Juan, Puerto Rico",Don Omar
+119,USHER,"Dallas, Texas, U.S.",32.77917; -96.80889,Dallas,Usher (musician)
+120,Charlie Puth,"Rumson, New Jersey, United States",40.37194; -73.99944,"Rumson, New Jersey",Charlie Puth
+121,Justin Timberlake,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",Justin Timberlake
+122,Tiësto,"Breda, North Brabant, Netherlands",51.58889; 4.77583,Breda,Tiësto
+123,Sean Paul,"Kingston, Jamaica",17.97139; -76.79306,"Kingston, Jamaica",Sean Paul
+124,Tyga,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Tyga
+125,Kali Uchis,"Alexandria, Virginia, U.S.",38.82028; -77.05028,"Alexandria, Virginia",Kali Uchis
+126,Kodak Black,"Pompano Beach, Florida, U.S.",26.23472; -80.12556,"Pompano Beach, Florida",Kodak Black
+127,Jason Derulo,"Miramar, Florida, U.S.",25.97667; -80.32306,"Miramar, Florida",Jason Derulo
+128,BLACKPINK,"Seoul, South Korea",37.56000; 126.99000,Seoul,Blackpink
+129,JHAYCO,"Río Piedras, San Juan, Puerto Rico",18.39556; -66.04583,"Río Piedras, Puerto Rico",Jhayco
+130,Bebe Rexha,"New York City, U.S.",40.7128; -74.0061,New York City,Bebe Rexha
+131,Daft Punk,"Paris, France",48.8567; 2.3522,Paris,Daft Punk
+132,Luis Miguel,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Luis Miguel
+133,Demi Lovato,"Albuquerque, New Mexico, U.S.",35.08444; -106.65167,"Albuquerque, New Mexico",Demi Lovato
+134,Akon,"St. Louis, Missouri, U.S.",38.62722; -90.19778,St. Louis,Akon
+135,AC/DC,"Sydney, New South Wales, Australia",-33.86778; 151.21000,Sydney,AC/DC
+136,Sebastian Yatra,"Medellín, Antioquia, Colombia",6.23083; -75.59056,Medellín,Sebastián Yatra
+137,Carín León,"Hermosillo, Sonora, Mexico",29.09889; -110.95417,Hermosillo,Carín León
+138,Alan Walker,"Northampton, England",52.2303748; -0.8937527,Northampton,Alan Walker
+139,A Boogie Wit da Hoodie,"The Bronx, New York City, U.S.",40.83722; -73.88611,The Bronx,A Boogie wit da Hoodie
+140,Fleetwood Mac,"London, England",51.50722; -0.12750,London,Fleetwood Mac
+141,Hozier,"Newcastle, County Wicklow, Ireland",53.0692; -6.0621,"Newcastle, County Wicklow",Hozier
+142,Ellie Goulding,"Hereford, Herefordshire, England",52.056; -2.716,Hereford,Ellie Goulding
+143,Radiohead,"Abingdon, Oxfordshire, England",51.67167; -1.27833,Abingdon-on-Thames,Radiohead
+144,Big Sean,"Santa Monica, California, U.S.",34.02194; -118.48139,"Santa Monica, California",Big Sean
+145,Flo Rida,"Miami Gardens, Florida, U.S.",25.94194; -80.25639,"Miami Gardens, Florida",Flo Rida
+146,P!nk,"Doylestown, Pennsylvania, U.S.",40.31278; -75.12889,"Doylestown, Pennsylvania",Pink (singer)
+147,Nirvana,"Aberdeen, Washington, U.S.",46.95861; -123.81056,"Aberdeen, Washington",Nirvana (band)
+148,Pop Smoke,"Brooklyn, New York City, U.S.",40.650; -73.950,Brooklyn,Pop Smoke
+149,Britney Spears,"McComb, Mississippi, U.S.",31.2444722; -90.4715917,"McComb, Mississippi",Britney Spears
+150,James Arthur,"Middlesbrough, North Yorkshire, England",54.57611; -1.23472,Middlesbrough,James Arthur
+151,Tory Lanez,"Brampton, Ontario, Canada",43.68833; -79.76083,Brampton,Tory Lanez
+152,Pharrell Williams,"Virginia Beach, Virginia, U.S.",36.85000; -75.97778,"Virginia Beach, Virginia",Pharrell Williams
+153,DJ Snake,"Paris, France",48.8567; 2.3522,Paris,DJ Snake
+154,Daniel Caesar,"Scarborough, Ontario, Canada",43.75583; -79.23083,"Scarborough, Ontario",Daniel Caesar
+155,Black Eyed Peas,"Los Angeles, California",34.050; -118.250,Los Angeles,Black Eyed Peas
+156,Swae Lee,"Inglewood, California, U.S.",33.95750; -118.34611,"Inglewood, California",Swae Lee
+157,Shreya Ghoshal,"Berhampore, West Bengal, India",24.1; 88.25,Berhampore,Shreya Ghoshal
+158,Duki,"Almagro, Buenos Aires, Argentina",,,Duki (rapper)
+159,Bizarrap,"Ramos Mejía, Argentina",-34.650; -58.567,Ramos Mejía,Bizarrap
+160,Migos,"Lawrenceville, Georgia, U.S.",33.95222; -83.99333,"Lawrenceville, Georgia",Migos
+161,The Kid LAROI,"Sydney, New South Wales, Australia",-33.86778; 151.21000,Sydney,The Kid Laroi
+162,Marília Mendonça,"Cristianópolis, Goiás, Brazil",-17.19889; -48.69806,Cristianópolis,Marília Mendonça
+163,Anitta,"Rio de Janeiro, Brazil",-22.91111; -43.20556,Rio de Janeiro,Anitta (singer)
+164,Green Day,"Rodeo, California, U.S.",38.03306; -122.26694,"Rodeo, California",Green Day
+165,Lil Durk,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Lil Durk
+166,Polo G,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Polo G
+167,A.R. Rahman,"Madras, Madras State, India",13.0825; 80.275,Chennai,A. R. Rahman
+168,G-Eazy,"Oakland, California, US",37.80444; -122.27083,"Oakland, California",G-Eazy
+169,Kid Cudi,"Cleveland, Ohio, U.S.",41.4992; -81.6947,Cleveland,Kid Cudi
+170,Justin Quiles,"Bridgeport, Connecticut, U.S.",41.18639; -73.19556,"Bridgeport, Connecticut",Justin Quiles
+171,Bob Marley & The Wailers,"Kingston, Jamaica",17.97139; -76.79306,"Kingston, Jamaica",Bob Marley and the Wailers
+172,Stray Kids,"Seoul, South Korea",37.56000; 126.99000,Seoul,Stray Kids
+173,Anirudh Ravichander,"Chennai, Tamil Nadu, India",13.0825; 80.275,Chennai,Anirudh Ravichander
+174,Ne-Yo,"Camden, Arkansas, U.S.",33.58444; -92.83417,"Camden, Arkansas",Ne-Yo
+175,Gucci Mane,"Bessemer, Alabama, US",33.37111; -86.97278,"Bessemer, Alabama",Gucci Mane
+176,ROSALÍA,"Sant Cugat del Vallès, Catalonia, Spain",41.467; 2.083,Sant Cugat del Vallès,Rosalía
+177,Charli xcx,"Cambridge, England",52.20500; 0.12250,Cambridge,Charli XCX
+178,Joji,"Osaka, Japan",34.69389; 135.50222,Osaka,Joji (musician)
+179,Fall Out Boy,"Wilmette, Illinois, U.S.",42.07722; -87.72361,"Wilmette, Illinois",Fall Out Boy
+180,PARTYNEXTDOOR,"Mississauga, Ontario, Canada",43.600; -79.650,Mississauga,PartyNextDoor
+181,Jorge & Mateus,"Itumbiara, Goiás, Brazil",-18.41667; -49.21667,Itumbiara,Jorge & Mateus
+182,Offset,"Lawrenceville, Georgia, U.S.",33.95222; -83.99333,"Lawrenceville, Georgia",Offset (rapper)
+183,Panic! At The Disco,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,Panic! at the Disco
+184,Tame Impala,"Perth, Western Australia, Australia",-32; 115.9,Perth,Tame Impala
+185,Quevedo,"Madrid, Spain",40.4169; -3.7033,Madrid,Quevedo (singer)
+186,Morat,"Bogotá, Colombia",4.71111; -74.07222,Bogotá,Morat (band)
+187,Zara Larsson,"Solna, Stockholm County, Sweden",59.350; 18.000,Solna,Zara Larsson
+188,Tito Double P,"Tepic, Nayarit, Mexico",21.50833; -104.89306,Tepic,Tito Double P
+189,Jul,"Marseille, France",43.2964; 5.37,Marseille,Jul (rapper)
+190,2Pac,"Manhattan, New York City, U.S.",40.7127; -74.0059,Manhattan,Tupac Shakur
+191,Gorillaz,"London, England",51.50722; -0.12750,London,Gorillaz
+192,Lewis Capaldi,"Glasgow, Scotland",55.86111; -4.25000,Glasgow,Lewis Capaldi
+193,Grupo Frontera,"Edinburg, Texas, U.S.",26.30417; -98.16389,"Edinburg, Texas",Grupo Frontera
+194,Camilo,"Medellín, Antioquia, Colombia",6.23083; -75.59056,Medellín,Camilo (singer)
+195,Lenny Tavárez,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Lenny Tavárez
+196,2 Chainz,"College Park, Georgia, U.S.",33.61750; -84.46750,"College Park, Georgia",2 Chainz
+197,NF,"Gladwin, Michigan, U.S.",43.98306; -84.48972,"Gladwin, Michigan",NF (rapper)
+198,Bryson Tiller,"Louisville, Kentucky, U.S.",38.25611; -85.75139,"Louisville, Kentucky",Bryson Tiller
+199,Rels B,"Palma de Mallorca, Spain",39.567; 2.650,Palma de Mallorca,Rels B
+200,Roddy Ricch,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Roddy Ricch
+201,Guns N' Roses,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Guns N' Roses
+202,Mariah Carey,"Huntington, New York, US",40.86000; -73.35222,"Huntington, New York",Mariah Carey
+203,Noah Kahan,"Strafford, Vermont, U.S.",43.87000; -72.37722,"Strafford, Vermont",Noah Kahan
+204,Megan Thee Stallion,"San Antonio, Texas, U.S.",29.425; -98.4939,San Antonio,Megan Thee Stallion
+205,Christian Nodal,"Caborca, Sonora, Mexico",30.717; -112.150,Caborca,Christian Nodal
+206,Brent Faiyaz,"Columbia, Maryland, U.S.",39.20361; -76.85694,"Columbia, Maryland",Brent Faiyaz
+207,Martin Garrix,"Amstelveen, Netherlands",52.300; 4.850,Amstelveen,Martin Garrix
+208,Banda MS de Sergio Lizárraga,"Mazatlán, Sinaloa, México",23.217; -106.417,Mazatlán,Banda MS
+209,Pink Floyd,"London, England",51.50722; -0.12750,London,Pink Floyd
+210,mgk,"Houston, Texas, U.S.",29.75667; -95.36528,Houston,MGK
+211,Wisin & Yandel,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin & Yandel
+212,Dr. Dre,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Dr. Dre
+213,Mora,,,,
+214,Cigarettes After Sex,"El Paso, Texas, U.S.",31.75917; -106.48861,"El Paso, Texas",Cigarettes After Sex
+215,Childish Gambino,"Edwards Air Force Base, California, U.S.",34.90556; -117.88361,Edwards Air Force Base,Donald Glover
+216,Wisin,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin
+217,Major Lazer,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Major Lazer
+218,John Mayer,"Bridgeport, Connecticut, U.S.",41.18639; -73.19556,"Bridgeport, Connecticut",John Mayer
+219,Miguel,"Oakland, California, US",37.80444; -122.27083,"Oakland, California",Roberto Miguel
+220,Lil Nas X,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Lil Nas X
+221,System Of A Down,"Glendale, California, U.S.",34.14611; -118.25500,"Glendale, California",System of a Down
+222,Logic,"Rockville, Maryland, U.S.",39.08000; -77.14278,"Rockville, Maryland",Logic (rapper)
+223,ABBA,"Stockholm, Sweden",59.32944; 18.06861,Stockholm,ABBA
+224,Becky G,"Inglewood, California, U.S.",33.95750; -118.34611,"Inglewood, California",Becky G
+225,Yandel,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Yandel
+226,Enrique Iglesias,"Madrid, Spain",40.4169; -3.7033,Madrid,Enrique Iglesias
+227,Lil Yachty,"Mableton, Georgia, U.S.",33.81833; -84.57611,"Mableton, Georgia",Lil Yachty
+228,Luis R Conriquez,"Caborca, Sonora, Mexico",30.717; -112.150,Caborca,Luis R. Conriquez
+229,Zion & Lennox,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Zion & Lennox
+230,5 Seconds of Summer,"Sydney, New South Wales, Australia",-33.86778; 151.21000,Sydney,5 Seconds of Summer
+231,Jack Harlow,"Louisville, Kentucky, U.S.",38.25611; -85.75139,"Louisville, Kentucky",Jack Harlow
+232,TWICE,"Seoul, South Korea",37.56000; 126.99000,Seoul,Twice
+233,Ñengo Flow,"Río Piedras, Puerto Rico",18.39556; -66.04583,"Río Piedras, Puerto Rico",Ñengo Flow
+234,Ava Max,"Milwaukee, Wisconsin, US",43.05; -87.95,Milwaukee,Ava Max
+235,ZAYN,"Bradford, West Yorkshire, England",53.79444; -1.75194,Bradford,Zayn Malik
+236,Michael Bublé,"Burnaby, British Columbia, Canada",49.267; -122.967,Burnaby,Michael Bublé
+237,Macklemore,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Macklemore
+238,Anne-Marie,"East Tilbury, Essex, England",51.4657; 0.4294,East Tilbury,Anne-Marie
+239,The Rolling Stones,"London, England",51.50722; -0.12750,London,The Rolling Stones
+240,Frank Sinatra,"Hoboken, New Jersey, US",40.74500; -74.03250,"Hoboken, New Jersey",Frank Sinatra
+241,Robin Schulz,"Osnabrück, West Germany",52.283; 8.050,Osnabrück,Robin Schulz
+242,Bryant Myers,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Bryant Myers
+243,Gusttavo Lima,"Presidente Olegário, Minas Gerais, Brazil",-18.41778; -46.41778,Presidente Olegário,Gusttavo Lima
+244,Eladio Carrion,"Kansas City, Kansas, U.S.",39.10667; -94.67639,"Kansas City, Kansas",Eladio Carrión
+245,Grupo Firme,"Tijuana, Baja California, Mexico",32.52500; -117.03333,Tijuana,Grupo Firme
+246,Amitabh Bhattacharya,,,,
+247,Alicia Keys,"New York City, U.S.",40.7128; -74.0061,New York City,Alicia Keys
+248,Kesha,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Kesha
+249,LAUV,"San Francisco, California, U.S.",37.77750; -122.41639,San Francisco,Lauv
+250,Madonna,"Bay City, Michigan, US",43.59500; -83.88861,"Bay City, Michigan",Madonna
+251,Reik,"Mexicali, Baja California, Mexico",32.66333; -115.46778,Mexicali,Reik
+252,John Legend,"Springfield, Ohio, U.S.",39.92000; -83.77083,"Springfield, Ohio",John Legend
+253,Meghan Trainor,"Nantucket, Massachusetts, U.S.",41.28278; -70.09944,Nantucket,Meghan Trainor
+254,Lil Tecca,,,,
+255,Lorde,"Takapuna, Auckland, New Zealand",-36.787; 174.772,Takapuna,Lorde
+256,MC Ryan SP,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Kevin
+257,Chris Stapleton,"Lexington, Kentucky, U.S.",38.04639; -84.49694,"Lexington, Kentucky",Chris Stapleton
+258,French Montana,"Casablanca, Morocco",33.533; -7.583,Casablanca,French Montana
+259,Melanie Martinez,"New York City, U.S.",40.7128; -74.0061,New York City,Melanie Martinez
+260,Elvis Presley,"Tupelo, Mississippi, US",34.25972; -88.72583,"Tupelo, Mississippi",Elvis Presley
+261,Rick Ross,"Clarksdale, Mississippi, U.S.",34.200; -90.567,"Clarksdale, Mississippi",Rick Ross
+262,Cris MJ,"La Serena, Chile",-29.900; -71.250,"La Serena, Chile",Cris MJ
+263,Zedd,"Saratov, Russian SFSR, Soviet Union",51.53; 46.035,Saratov,Zedd
+264,Paramore,"Franklin, Tennessee, U.S.",35.92917; -86.85750,"Franklin, Tennessee",Paramore
+265,Chance the Rapper,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Chance the Rapper
+266,Ninho,"Paris, France",48.8567; 2.3522,Paris,Ninho
+267,blackbear,"Daytona Beach, Florida, U.S.",29.21083; -81.08944,"Daytona Beach, Florida",Blackbear (musician)
+268,Creedence Clearwater Revival,"El Cerrito, California, U.S.",37.91583; -122.31167,"El Cerrito, California",Creedence Clearwater Revival
+269,T-Pain,"Tallahassee, Florida, U.S.",30.44194; -84.28194,"Tallahassee, Florida",T-Pain
+270,Jung Kook,"Busan, South Korea",35.18000; 129.07500,Busan,Jung Kook
+271,Skrillex,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Skrillex
+272,DJ Khaled,"New Orleans, Louisiana, U.S.",29.9761; -90.0783,New Orleans,DJ Khaled
+273,Wizkid,"Ojuelegba, Lagos, Nigeria",6.50927000; 3.3668500,Ojuelegba,Wizkid
+274,Oasis,"Manchester, England",53.47944; -2.24528,Manchester,Oasis (band)
+275,Christina Aguilera,"New York City, US",40.7128; -74.0061,New York City,Christina Aguilera
+276,Slipknot,"Des Moines, Iowa, U.S.",41.59083; -93.62083,"Des Moines, Iowa",Slipknot (band)
+277,Irshad Kamil,,,,Main Vaapas Aaunga(soundtrack)
+278,Little Mix,"London, England",51.50722; -0.12750,London,Little Mix
+279,Beéle,"Barranquilla, Atlántico, Colombia",10.98333; -74.80194,Barranquilla,Beéle
+280,The Notorious B.I.G.,"New York City, U.S.",40.7128; -74.0061,New York City,The Notorious B.I.G.
+281,Mitski,"Mie Prefecture, Japan",34.700; 136.500,Mie Prefecture,Mitski
+282,Tainy,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Tainy
+283,Zé Neto & Cristiano,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Cristiano Araújo
+284,Rammstein,"Berlin, Germany",52.52000; 13.40500,Berlin,Rammstein
+285,Labrinth,"Hackney, London, England",51.55000; -0.05833,London Borough of Hackney,Labrinth
+286,Chencho Corleone,"Guayama, Puerto Rico",17.97417; -66.11000,"Guayama, Puerto Rico",Chencho Corleone
+287,Darell,Puerto Rico,18.217; -66.500,Puerto Rico,Darell (rapper)
+288,Bon Jovi,"Sayreville, New Jersey, U.S.",40.4625; -74.3250,"Sayreville, New Jersey",Bon Jovi
+289,The Killers,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,The Killers
+290,blink-182,"Poway, California, U.S.",32.97000; -117.03861,"Poway, California",Blink-182
+291,Summer Walker,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Summer Walker
+292,Jhené Aiko,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Jhené Aiko
+293,Kehlani,"Oakland, California, U.S.",37.80444; -122.27083,"Oakland, California",Kehlani
+294,Clean Bandit,"Cambridge, England",52.20500; 0.12250,Cambridge,Clean Bandit
+295,David Bowie,"London, England",51.50722; -0.12750,London,David Bowie
+296,U2,"Dublin, Ireland",53.35000; -6.26028,Dublin,U2
+297,Aventura,"The Bronx, New York",40.83722; -73.88611,The Bronx,Aventura (band)
+298,Foo Fighters,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Foo Fighters
+299,The 1975,"Wilmslow, Cheshire, England",53.325; -2.239,Wilmslow,The 1975
+300,Maria Becerra,"Quilmes, Buenos Aires, Argentina",-34.71667; -58.26667,Quilmes,María Becerra
+301,Plan B,"London, England",51.50722; -0.12750,London,Plan B (musician)
+302,Steve Lacy,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Steve Lacy
+303,De La Ghetto,"New York City, U.S.",40.7128; -74.0061,New York City,De la Ghetto
+304,Troye Sivan,"Johannesburg, South Africa",-26.20444; 28.04556,Johannesburg,Troye Sivan
+305,Conan Gray,"Lemon Grove, California, U.S.",32.74139; -117.03167,"Lemon Grove, California",Conan Gray
+306,Ludacris,"Champaign, Illinois, U.S.",40.1164; -88.2436,"Champaign, Illinois",Ludacris
+307,Burna Boy,"Port Harcourt, Rivers State, Nigeria",4.82417; 7.03361,Port Harcourt,Burna Boy
+308,Danny Ocean,"Caracas, Venezuela",10.50611; -66.91444,Caracas,Danny Ocean (singer)
+309,Meek Mill,"Philadelphia, Pennsylvania, U.S.",39.9528; -75.1636,Philadelphia,Meek Mill
+310,My Chemical Romance,"New Jersey, U.S.",40.0; -74.5,New Jersey,My Chemical Romance
+311,Alessia Cara,"Mississauga, Ontario, Canada",43.600; -79.650,Mississauga,Alessia Cara
+312,Vishal-Shekhar,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Vishal–Shekhar
+313,Paulo Londra,"Córdoba, Argentina",-31.417; -64.183,"Córdoba, Argentina",Paulo Londra
+314,La Arrolladora Banda El Limón De Rene Camacho,,,,Todo Depende de Ti
+315,Yeat,"Irvine, California, U.S.",33.66944; -117.82306,"Irvine, California",Yeat
+316,Matheus & Kauan,"Itapuranga, Goiás",-15.56194; -49.94889,Itapuranga,Matheus & Kauan
+317,Alok,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Alok (DJ)
+318,Bring Me The Horizon,"Sheffield, South Yorkshire, England",53.38083; -1.47028,Sheffield,Bring Me the Horizon
+319,Central Cee,"Notting Hill, London, England",51.5096; -0.2043,Notting Hill,Central Cee
+321,Mac DeMarco,"Duncan, British Columbia, Canada",48.7786; -123.7081,"Duncan, British Columbia",Mac DeMarco
+322,Benson Boone,"Monroe, Washington, U.S.",47.85778; -121.98833,"Monroe, Washington",Benson Boone
+323,Dalex,"Philadelphia, Pennsylvania, U.S.",39.9528; -75.1636,Philadelphia,Dalex
+324,Nickelback,"Hanna, Alberta, Canada",51.63833; -111.94194,"Hanna, Alberta",Nickelback
+325,Marc Anthony,"New York City, U.S.",40.7128; -74.0061,New York City,Marc Anthony
+326,Maná,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Maná
+327,Led Zeppelin,"London, England",51.50722; -0.12750,London,Led Zeppelin
+328,Måneskin,"Rome, Italy",41.89333; 12.48278,Rome,Måneskin
+329,Florida Georgia Line,"Nashville, Tennessee, U.S.",36.16222; -86.77444,"Nashville, Tennessee",Florida Georgia Line
+330,Luis Fonsi,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Luis Fonsi
+331,RAYE,"Tooting, London, England",51.4280; -0.1650,Tooting,Raye
+332,Neton Vega,"La Paz, Baja California Sur, Mexico",24.14222; -110.31083,"La Paz, Baja California Sur",Netón Vega
+333,Gracie Abrams,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Gracie Abrams
+334,Timbaland,"Norfolk, Virginia, U.S.",36.84694; -76.28528,"Norfolk, Virginia",Timbaland
+335,Jeremih,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Jeremih
+336,The Lumineers,"Ramsey, New Jersey, U.S.",41.061325; -74.146996,"Ramsey, New Jersey",The Lumineers
+337,Oscar Maydon,"Mexicali, Baja California, Mexico",32.66333; -115.46778,Mexicali,Óscar Maydon
+338,Anderson .Paak,"Oxnard, California, U.S.",34.19139; -119.18250,"Oxnard, California",Anderson .Paak
+339,Chase Atlantic,"Cairns, Queensland, Australia",-16.92; 145.78,Cairns,Chase Atlantic
+340,Julión Álvarez y su Norteño Banda,"La Concordia, Chiapas, Mexico",16.117; -92.683,"La Concordia, Chiapas",Julión Álvarez
+341,Prince Royce,"New York City, U.S.",40.7128; -74.0061,New York City,Prince Royce
+342,Bastille,"London, England",51.50722; -0.12750,London,Bastille (band)
+343,Sfera Ebbasta,"Sesto San Giovanni, Lombardy, Italy",45.533; 9.233,Sesto San Giovanni,Sfera Ebbasta
+344,Florence + The Machine,"London, England",51.50722; -0.12750,London,Florence and the Machine
+345,YG,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",YG (rapper)
+346,Alejandro Sanz,"Madrid, Spain",40.4169; -3.7033,Madrid,Alejandro Sanz
+347,Lil Tjay,"New York City, U.S.",40.7128; -74.0061,New York City,Lil Tjay
+348,GIVĒON,"Long Beach, California, U.S.",33.76833; -118.19556,"Long Beach, California",Giveon
+349,Billy Joel,"New York City, U.S.",40.7128; -74.0061,New York City,Billy Joel
+350,Luke Bryan,"Edison, Georgia, U.S.",31.56083; -84.73806,"Edison, Georgia",Luke Bryan
+351,Muse,"Teignmouth, Devon, England",50.5515; -3.4886,Teignmouth,Muse (band)
+352,Jonas Blue,"Essex, England",51.750; 0.583,Essex,Jonas Blue
+353,Teddy Swims,"Conyers, Georgia, U.S.",33.66639; -84.00750,"Conyers, Georgia",Teddy Swims
+354,Juanes,"Medellín, Colombia",6.23083; -75.59056,Medellín,Juanes
+355,Jennifer Lopez,"New York City, U.S.",40.7128; -74.0061,New York City,Jennifer Lopez
+356,Cartel De Santa,"Santa Catarina, Nuevo León, Mexico",25.683; -100.450,"Santa Catarina, Nuevo León",Cartel de Santa
+357,T.I.,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,T.I.
+358,Gabito Ballesteros,"Cumpas, Sonora, Mexico",29.64611; -110.86889,Sonora,Gabito Ballesteros
+359,El Alfa,"Bajos de Haina, Dominican Republic",18.417; -70.033,Bajos de Haina,El Alfa
+360,Alka Yagnik,"Kolkata, West Bengal, India",22.5675; 88.37,Kolkata,Alka Yagnik
+361,Blessd,"Itagüí, Antioquia, Colombia",6.167; -75.617,Itagüí,Blessd
+362,NATTI NATASHA,"Santiago de los Caballeros, Dominican Republic",19.45722; -70.68889,Santiago de los Caballeros,Natti Natasha
+363,Bruce Springsteen,"Long Branch, New Jersey, U.S.",40.295372; -73.989899,"Long Branch, New Jersey",Bruce Springsteen
+364,Alfredo Olivas,"Ciudad Obregón, Sonora, Mexico",27.49389; -109.93889,Ciudad Obregón,Alfredo Olivas
+365,Jonas Brothers,"Wyckoff, New Jersey, U.S.",40.999093; -74.168849,"Wyckoff, New Jersey",Jonas Brothers
+366,Hans Zimmer,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,Hans Zimmer
+367,Julia Michaels,"Davenport, Iowa, U.S.",41.55682; -90.603948,"Davenport, Iowa",Julia Michaels
+368,Deftones,"Sacramento, California, U.S.",38.58111; -121.49389,"Sacramento, California",Deftones
+369,Clairo,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Clairo
+370,Whitney Houston,"Newark, New Jersey, U.S.",40.7356; -74.1722,"Newark, New Jersey",Whitney Houston
+371,Tove Lo,"Helsingborg, Sweden",56.050; 12.717,Helsingborg,Tove Lo
+372,DJ Luian,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",DJ Luian
+373,Amy Winehouse,"Southgate, London, England",51.6316; -0.1265,"Southgate, London",Amy Winehouse
+374,TV Girl,"San Diego, California, U.S.",32.71500; -117.16250,San Diego,TV Girl
+375,Tanishk Bagchi,"Kolkata, West Bengal, India",22.5675; 88.37,Kolkata,Tanishk Bagchi
+376,Dave,"Tottenham, Middlesex, England",51.59750; -0.06806,Tottenham,Dave Clark (musician)
+377,Avril Lavigne,"Belleville, Ontario, Canada",44.167; -77.383,"Belleville, Ontario",Avril Lavigne
+378,Lost Frequencies,"Brussels, Belgium",50.84667; 4.35250,City of Brussels,Lost Frequencies
+379,Kings of Leon,"Mount Juliet, Tennessee, U.S.",36.20278; -86.51361,"Mount Juliet, Tennessee",Kings of Leon
+380,Joan Sebastian,"Juliantla, Guerrero, Mexico",18.317; -99.867,Juliantla,Joan Sebastian
+381,Alejandro Fernández,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Alejandro Fernández
+382,Glass Animals,"Oxford, England",51.75194; -1.25778,Oxford,Glass Animals
+383,Sachin-Jigar,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Sachin–Jigar
+384,Fetty Wap,"Paterson, New Jersey, U.S.",40.91667; -74.17222,"Paterson, New Jersey",Fetty Wap
+385,NAV,"Toronto, Ontario, Canada",43.65250; -79.38167,Toronto,Nav (rapper)
+386,Jack Johnson,"North Shore, Oahu, Hawaii, U.S.",21.6197; -158.0856,North Shore (Oʻahu),Jack Johnson (musician)
+387,SEVENTEEN,"Seoul, South Korea",37.56000; 126.99000,Seoul,Seventeen (South Korean band)
+388,The Script,"Dublin, Ireland",53.35000; -6.26028,Dublin,The Script
+389,TINI,"Buenos Aires, Argentina",-34.60389; -58.38139,Buenos Aires,Tini (singer)
+390,Backstreet Boys,"Orlando, Florida, U.S.",28.54222; -81.37917,"Orlando, Florida",Backstreet Boys
+391,Jimin,"Busan, South Korea",35.18000; 129.07500,Busan,Jimin
+392,Mambo Kingz,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",DJ Luian
+393,NLE Choppa,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",NLE Choppa
+394,GIMS,"Kinshasa, DR Congo",-4.32194; 15.31194,Kinshasa,Gims
+395,Calibre 50,"Mazatlán, Sinaloa, Mexico",23.217; -106.417,Mazatlán,Calibre 50
+396,Chappell Roan,"Willard, Missouri, U.S.",37.29444; -93.42333,"Willard, Missouri",Chappell Roan
+397,Stevie Wonder,"Saginaw, Michigan, U.S.",43.42000; -83.95000,"Saginaw, Michigan",Stevie Wonder
+398,Juicy J,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",Juicy J
+399,Mark Ronson,"London, England",51.50722; -0.12750,London,Mark Ronson
+400,Kelly Clarkson,"Fort Worth, Texas, U.S.",32.75639; -97.33250,"Fort Worth, Texas",Kelly Clarkson
+401,The Offspring,"Garden Grove, California, U.S.",33.77889; -117.96028,"Garden Grove, California",The Offspring
+402,Bonez MC,"Hamburg, West Germany",53.550; 10.000,Hamburg,Bonez MC
+404,Milo j,"Morón, Buenos Aires, Argentina",-34.650; -58.617,"Morón, Buenos Aires",Milo J
+405,Jay Wheeler,"Salinas, Puerto Rico",17.977; -66.298,"Salinas, Puerto Rico",Jay Wheeler
+406,felix jaehn,"Hamburg, Germany",53.550; 10.000,Hamburg,Felix Jaehn
+407,Niall Horan,"Mullingar, County Westmeath, Ireland",53.5224; -7.3378,Mullingar,Niall Horan
+408,6ix9ine,"New York City, U.S.",40.7128; -74.0061,New York City,6ix9ine
+409,Nate Dogg,"Long Beach, California, U.S.",33.76833; -118.19556,"Long Beach, California",Nate Dogg
+410,Noriel,"Hato Rey, Puerto Rico",18.4235; -66.0576,Hato Rey,Noriel
+411,Vicente Fernández,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Vicente Fernández
+412,Three Days Grace,"Norwood, Ontario, Canada",44.35306; -78.01833,Asphodel–Norwood,Three Days Grace
+413,Aerosmith,"Boston, Massachusetts, U.S.",42.36028; -71.05778,Boston,Aerosmith
+414,Bee Gees,,,,Bee Gees
+415,Udit Narayan,"Baisi, Supaul district, Bihar, India",25.9300; 86.2500,Supaul district,Udit Narayan
+416,Piso 21,"Medellín, Colombia",6.23083; -75.59056,Medellín,Piso 21
+417,Rod Wave,"St. Petersburg, Florida, U.S.",27.82222; -82.67056,"St. Petersburg, Florida",Rod Wave
+418,Vance Joy,"Melbourne, Victoria, Australia",-37.81417; 144.96306,Melbourne,Vance Joy
+419,Bon Iver,"Eau Claire, Wisconsin, U.S.",44.817; -91.500,"Eau Claire, Wisconsin",Bon Iver
+420,Eslabon Armado,"Patterson, California, U.S.",37.47306; -121.13278,"Patterson, California",Eslabón Armado
+421,JENNIE,"Seongnam, Gyeonggi, South Korea",37.433; 127.150,Seongnam,Jennie (singer)
+422,Russ,"Secaucus, New Jersey, U.S.",40.781958; -74.067649,"Secaucus, New Jersey",Russ (rapper)
+423,Rae Sremmurd,"Tupelo, Mississippi, U.S.",34.25972; -88.72583,"Tupelo, Mississippi",Rae Sremmurd
+424,Jess Glynne,"Hampstead, London, England",51.5541; -0.1744,Hampstead,Jess Glynne
+425,The Smiths,"Manchester, England",53.47944; -2.24528,Manchester,The Smiths
+426,Eagles,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Eagles (band)
+427,The Police,"London, England",51.50722; -0.12750,London,The Police
+428,Phil Collins,"London, England",51.50722; -0.12750,London,Phil Collins
+429,The Strokes,"New York City, New York, U.S.",40.7128; -74.0061,New York City,The Strokes
+430,Atif Aslam,"Wazirabad, Punjab, Pakistan",32.43528; 74.11417,Wazirabad,Atif Aslam
+431,Ovy On The Drums,"Medellín, Colombia",6.23083; -75.59056,Medellín,Ovy on the Drums
+432,Olivia Dean,"Tottenham, London, England",51.59750; -0.06806,Tottenham,Olivia Dean
+433,Dire Straits,"London, England",51.50722; -0.12750,London,Dire Straits
+434,NewJeans,"Seoul, South Korea",37.56000; 126.99000,Seoul,NewJeans
+435,Avenged Sevenfold,"Huntington Beach, California, U.S.",33.69278; -118.00028,"Huntington Beach, California",Avenged Sevenfold
+436,Ricardo Arjona,"Jocotenango, Guatemala",14.58194; -90.74361,Jocotenango,Ricardo Arjona
+437,Los Ángeles Azules,"Iztapalapa, Mexico City, Mexico",19.35833; -99.09306,Iztapalapa,Los Ángeles Azules
+438,Rex Orange County,"Grayshott, England",51.11031; -0.75437,Grayshott,Rex Orange County
+439,ScHoolboy Q,"Wiesbaden, West Germany",50.08250; 8.24000,Wiesbaden,Schoolboy Q
+440,6LACK,"Baltimore, Maryland, U.S.",39.28944; -76.61528,Baltimore,6lack
+441,Disclosure,"Reigate, Surrey, England",51.237; -0.206,Reigate,Disclosure (band)
+442,Brytiago,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Brytiago
+443,Alesso,"Stockholm, Sweden",59.32944; 18.06861,Stockholm,Alesso
+444,RAF Camora,"Vevey, Switzerland",46.467; 6.850,Vevey,RAF Camora
+445,Nelly,"Austin, Texas, U.S.",30.26722; -97.74306,"Austin, Texas",Nelly
+446,Mumford & Sons,"London, England",51.50722; -0.12750,London,Mumford & Sons
+447,Kumaar,"New Delhi, India",28.6139; 77.2089,New Delhi,Sachin Gupta (musician)
+448,Pearl Jam,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Pearl Jam
+449,Zion,South Korea,36; 128,South Korea,Zion.T
+450,Ryan Castro,"Bello, Antioquia, Colombia",6.333; -75.567,"Bello, Antioquia",Ryan Castro
+451,Nelly Furtado,"Victoria, British Columbia, Canada",48.42833; -123.36472,"Victoria, British Columbia",Nelly Furtado
+452,Wesley Safadão,"Fortaleza, Ceará, Brazil",-3.72750; -38.52750,Fortaleza,Wesley Safadão
+453,Disturbed,"Chicago, Illinois, U.S.",41.88194; -87.62778,Chicago,Disturbed
+454,H.E.R.,"Vallejo, California, U.S.",38.11306; -122.23583,"Vallejo, California",H.E.R.
+455,Rita Ora,"Pristina, SFR Yugoslavia (now Kosovo )",42.66667; 21.16667,Pristina,Rita Ora
+456,Kevin Gates,"Baton Rouge, Louisiana, U.S.",30.44750; -91.17861,"Baton Rouge, Louisiana",Kevin Gates
+457,beabadoobee,"Iloilo City, Philippines",10.7; 122.57,Iloilo City,Beabadoobee
+458,Karan Aujla,"Ludhiana district, Punjab, India",30.883; 75.850,Ludhiana district,Karan Aujla
+459,Céline Dion,"Charlemagne, Quebec, Canada",45.717; -73.483,"Charlemagne, Quebec",Celine Dion
+460,Bryan Adams,"Kingston, Ontario, Canada",44.23056; -76.48111,"Kingston, Ontario",Bryan Adams
+461,ENHYPEN,"Seoul, South Korea",37.56000; 126.99000,Seoul,Enhypen
+462,Dominic Fike,"Naples, Florida, U.S.",26.13611; -81.79444,"Naples, Florida",Dominic Fike
+463,Ana Castela,"Amambai, Mato Grosso do Sul, Brazil",-23.10389; -55.22583,Amambai,Ana Castela
+464,LANY,"Nashville, Tennessee, U.S.",36.16222; -86.77444,"Nashville, Tennessee",LANY
+465,Johnny Cash,"Kingsland, Arkansas, U.S.",33.87000; -92.27917,"Kingsland, Arkansas",Johnny Cash
+466,B.o.B,"Winston-Salem, North Carolina, U.S.",36.10278; -80.26083,"Winston-Salem, North Carolina",B.o.B
+467,Jason Aldean,"Macon, Georgia, U.S.",32.83472; -83.65167,"Macon, Georgia",Jason Aldean
+468,Luan Santana,"Campo Grande, Mato Grosso do Sul, Brazil",-20.48389; -54.61500,Campo Grande,Luan Santana
+469,KHEA,"Virreyes, Buenos Aires, Argentina",-34.450; -58.533,"Virreyes, Buenos Aires",Khea
+470,Maiara & Maraisa,"São José dos Quatro Marcos, Mato Grosso, Brazil",-15.6208; -58.1758,São José dos Quatro Marcos,Maiara & Maraisa
+471,Mc IG,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC IG
+472,Tiago PZK,"Monte Grande, Buenos Aires, Argentina",-34.827194; -58.462028,Monte Grande,Tiago PZK
+473,Tom Odell,"Chichester, West Sussex, England",50.8365; -0.7792,Chichester,Tom Odell
+474,Macklemore & Ryan Lewis,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Macklemore & Ryan Lewis
+475,Thomas Rhett,"Valdosta, Georgia, U.S.",30.84667; -83.28306,"Valdosta, Georgia",Thomas Rhett
+476,MØ,"Ubberud, Odense, Denmark",55.39694; 10.25583,Ubberud,MØ
+477,Five Finger Death Punch,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,Five Finger Death Punch
+478,Kane Brown,"Chattanooga, Tennessee, U.S.",35.04583; -85.30944,"Chattanooga, Tennessee",Kane Brown
+479,Laufey,"Reykjavík, Iceland",64.14583; -21.94250,Reykjavík,Laufey (singer)
+480,Grupo Menos É Mais,"Gama, Federal District, Brazil",-16.01944; -48.06694,"Gama, Federal District",Menos É Mais
+481,Nicki Nicole,"Rosario, Santa Fe, Argentina",-32.95750; -60.63944,Rosario,Nicki Nicole
+482,Moneybagg Yo,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",Moneybagg Yo
+483,Magenta,"Wales, UK",52.3; -3.8,Wales,Magenta (Welsh band)
+484,Ryan Lewis,"Spokane, Washington, U.S.",47.65889; -117.42500,"Spokane, Washington",Ryan Lewis
+485,Morad,"L'Hospitalet de Llobregat, Catalonia, Spain",41.35972; 2.10000,L'Hospitalet de Llobregat,Morad (rapper)
+486,Calum Scott,"Beverley, East Riding of Yorkshire, England",53.84361; -0.43000,Beverley,Calum Scott
+487,TOMORROW X TOGETHER,"Seoul, South Korea",37.56000; 126.99000,Seoul,Tomorrow X Together
+488,Grupo Marca Registrada,"Culiacán, Sinaloa, Mexico",24.80694; -107.39389,Culiacán,Grupo Marca Registrada
+489,benny blanco,"Reston, Virginia, U.S.",38.95889; -77.35861,"Reston, Virginia",Benny Blanco
+490,JID,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,JID
+491,YNW Melly,"Gifford, Florida, U.S.",27.67556; -80.42528,"Gifford, Florida",YNW Melly
+493,Los Temerarios,"Fresnillo, Zacatecas, Mexico",23.17500; -102.86750,Fresnillo,Los Temerarios
+492,Juan Gabriel,"Parácuaro, Michoacán, Mexico",19.14667; -102.21944,Parácuaro,Juan Gabriel
+494,Jason Mraz,"Mechanicsville, Virginia, U.S.",37.60389; -77.37222,"Mechanicsville, Virginia",Jason Mraz
+495,The Cure,"Crawley, West Sussex, England",51.10917; -0.18722,Crawley,The Cure
+496,The Marías,"Los Angeles, California, US",34.050; -118.250,Los Angeles,The Marías
+497,Limp Bizkit,"Jacksonville, Florida, U.S.",30.32611; -81.65806,"Jacksonville, Florida",Limp Bizkit
+498,Korn,"Bakersfield, California, U.S.",35.3733; -119.0189,"Bakersfield, California",Korn
+499,Omar Courtz,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Omar Courtz
