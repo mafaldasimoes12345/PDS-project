@@ -46,7 +46,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 44,Myke Towers,"Río Piedras, Puerto Rico",18.39556; -66.04583,"Río Piedras, Puerto Rico",Myke Towers
 45,Linkin Park,"Agoura Hills, California, U.S.",34.15333; -118.76167,"Agoura Hills, California",Linkin Park
 46,Peso Pluma,"Zapopan, Jalisco, Mexico",20.717; -103.400,Zapopan,Peso Pluma
-47,J. Cole,"Frankfurt, West Germany",,,J. Cole
+47,J. Cole,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,J. Cole
 48,Lil Uzi Vert,"Philadelphia, Pennsylvania, US",39.9528; -75.1636,Philadelphia,Lil Uzi Vert
 49,Sia,"Adelaide, South Australia",-34.92750; 138.60000,Adelaide,Sia
 50,Doja Cat,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Doja Cat
@@ -72,7 +72,6 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 70,Selena Gomez,"Grand Prairie, Texas, US",32.71528; -96.96611,"Grand Prairie, Texas",Selena Gomez
 71,Ty Dolla $ign,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Ty Dolla Sign
 72,The Beatles,"Liverpool, England",53.4072; -2.9917,Liverpool,The Beatles
-73,Pitbull,"Miami, Florida, U.S.",,,Pitbull (rapper)
 74,Nicky Jam,"Lawrence, Massachusetts, U.S.",42.70694; -71.16361,"Lawrence, Massachusetts",Nicky Jam
 75,Playboi Carti,"Atlanta, Georgia, US",33.74889; -84.39000,Atlanta,Playboi Carti
 76,Halsey,"Edison, New Jersey, US",40.5274; -74.3933,"Edison, New Jersey",Halsey (singer)
@@ -155,7 +154,6 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 155,Black Eyed Peas,"Los Angeles, California",34.050; -118.250,Los Angeles,Black Eyed Peas
 156,Swae Lee,"Inglewood, California, U.S.",33.95750; -118.34611,"Inglewood, California",Swae Lee
 157,Shreya Ghoshal,"Berhampore, West Bengal, India",24.1; 88.25,Berhampore,Shreya Ghoshal
-158,Duki,"Almagro, Buenos Aires, Argentina",,,Duki (rapper)
 159,Bizarrap,"Ramos Mejía, Argentina",-34.650; -58.567,Ramos Mejía,Bizarrap
 160,Migos,"Lawrenceville, Georgia, U.S.",33.95222; -83.99333,"Lawrenceville, Georgia",Migos
 161,The Kid LAROI,"Sydney, New South Wales, Australia",-33.86778; 151.21000,Sydney,The Kid Laroi
@@ -205,18 +203,18 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 205,Christian Nodal,"Caborca, Sonora, Mexico",30.717; -112.150,Caborca,Christian Nodal
 206,Brent Faiyaz,"Columbia, Maryland, U.S.",39.20361; -76.85694,"Columbia, Maryland",Brent Faiyaz
 207,Martin Garrix,"Amstelveen, Netherlands",52.300; 4.850,Amstelveen,Martin Garrix
-208,Banda MS de Sergio Lizárraga,"Mazatlán, Sinaloa, México",23.217; -106.417,Mazatlán,Banda MS
+208,Banda MS de Sergio Lizárraga,"San Bernardino, California, U.S.",34.10417; -117.29222,"San Bernardino, California",Fuerza Regida
 209,Pink Floyd,"London, England",51.50722; -0.12750,London,Pink Floyd
 210,mgk,"Houston, Texas, U.S.",29.75667; -95.36528,Houston,MGK
 211,Wisin & Yandel,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin & Yandel
 212,Dr. Dre,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Dr. Dre
-213,Mora,"Cali, Colombia",3.42056; -76.52222,Cali,César Mora
+213,Mora,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Mora (singer)
 214,Cigarettes After Sex,"El Paso, Texas, U.S.",31.75917; -106.48861,"El Paso, Texas",Cigarettes After Sex
 215,Childish Gambino,"Edwards Air Force Base, California, U.S.",34.90556; -117.88361,Edwards Air Force Base,Donald Glover
 216,Wisin,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin
 217,Major Lazer,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Major Lazer
 218,John Mayer,"Bridgeport, Connecticut, U.S.",41.18639; -73.19556,"Bridgeport, Connecticut",John Mayer
-219,Miguel,"Oakland, California, US",37.80444; -122.27083,"Oakland, California",Roberto Miguel
+219,Miguel,"Lynwood, California, U.S.",33.92472; -118.20194,"Lynwood, California",Miguel (singer)
 220,Lil Nas X,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Lil Nas X
 221,System Of A Down,"Glendale, California, U.S.",34.14611; -118.25500,"Glendale, California",System of a Down
 222,Logic,"Rockville, Maryland, U.S.",39.08000; -77.14278,"Rockville, Maryland",Logic (rapper)
@@ -253,7 +251,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 253,Meghan Trainor,"Nantucket, Massachusetts, U.S.",41.28278; -70.09944,Nantucket,Meghan Trainor
 254,Lil Tecca,"New York City, U.S.",40.7128; -74.0061,New York City,Lil Tecca
 255,Lorde,"Takapuna, Auckland, New Zealand",-36.787; 174.772,Takapuna,Lorde
-256,MC Ryan SP,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Kevin
+256,MC Ryan SP,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Hariel
 257,Chris Stapleton,"Lexington, Kentucky, U.S.",38.04639; -84.49694,"Lexington, Kentucky",Chris Stapleton
 258,French Montana,"Casablanca, Morocco",33.533; -7.583,Casablanca,French Montana
 259,Melanie Martinez,"New York City, U.S.",40.7128; -74.0061,New York City,Melanie Martinez
@@ -280,7 +278,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 280,The Notorious B.I.G.,"New York City, U.S.",40.7128; -74.0061,New York City,The Notorious B.I.G.
 281,Mitski,"Mie Prefecture, Japan",34.700; 136.500,Mie Prefecture,Mitski
 282,Tainy,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Tainy
-283,Zé Neto & Cristiano,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Cristiano Araújo
+283,Zé Neto & Cristiano,"Rio de Janeiro, Brazil",-22.91111; -43.20556,Rio de Janeiro,Anitta (singer)
 284,Rammstein,"Berlin, Germany",52.52000; 13.40500,Berlin,Rammstein
 285,Labrinth,"Hackney, London, England",51.55000; -0.05833,London Borough of Hackney,Labrinth
 286,Chencho Corleone,"Guayama, Puerto Rico",17.97417; -66.11000,"Guayama, Puerto Rico",Chencho Corleone
@@ -309,9 +307,8 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 309,Meek Mill,"Philadelphia, Pennsylvania, U.S.",39.9528; -75.1636,Philadelphia,Meek Mill
 310,My Chemical Romance,"New Jersey, U.S.",40.0; -74.5,New Jersey,My Chemical Romance
 311,Alessia Cara,"Mississauga, Ontario, Canada",43.600; -79.650,Mississauga,Alessia Cara
-312,Vishal-Shekhar,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Vishal–Shekhar
+312,Vishal-Shekhar,"Bhuj, Kutch district, Gujarat, India",23.25; 69.67,Bhuj,Shekhar Ravjiani
 313,Paulo Londra,"Córdoba, Argentina",-31.417; -64.183,"Córdoba, Argentina",Paulo Londra
-314,La Arrolladora Banda El Limón De Rene Camacho,,,,
 315,Yeat,"Irvine, California, U.S.",33.66944; -117.82306,"Irvine, California",Yeat
 316,Matheus & Kauan,"Itapuranga, Goiás",-15.56194; -49.94889,Itapuranga,Matheus & Kauan
 317,Alok,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Alok (DJ)
@@ -336,7 +333,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 337,Oscar Maydon,"Mexicali, Baja California, Mexico",32.66333; -115.46778,Mexicali,Óscar Maydon
 338,Anderson .Paak,"Oxnard, California, U.S.",34.19139; -119.18250,"Oxnard, California",Anderson .Paak
 339,Chase Atlantic,"Cairns, Queensland, Australia",-16.92; 145.78,Cairns,Chase Atlantic
-340,Julión Álvarez y su Norteño Banda,"La Concordia, Chiapas, Mexico",16.117; -92.683,"La Concordia, Chiapas",Julión Álvarez
+340,Julión Álvarez y su Norteño Banda,"Guamúchil, Sinaloa",25.46389; -108.07944,Guamúchil,Joss Favela
 341,Prince Royce,"New York City, U.S.",40.7128; -74.0061,New York City,Prince Royce
 342,Bastille,"London, England",51.50722; -0.12750,London,Bastille (band)
 343,Sfera Ebbasta,"Sesto San Giovanni, Lombardy, Italy",45.533; 9.233,Sesto San Giovanni,Sfera Ebbasta
@@ -362,7 +359,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 363,Bruce Springsteen,"Long Branch, New Jersey, U.S.",40.295372; -73.989899,"Long Branch, New Jersey",Bruce Springsteen
 364,Alfredo Olivas,"Ciudad Obregón, Sonora, Mexico",27.49389; -109.93889,Ciudad Obregón,Alfredo Olivas
 365,Jonas Brothers,"Wyckoff, New Jersey, U.S.",40.999093; -74.168849,"Wyckoff, New Jersey",Jonas Brothers
-366,Hans Zimmer,"Frankfurt, West Germany",,,Hans Zimmer
+366,Hans Zimmer,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,Hans Zimmer
 367,Julia Michaels,"Davenport, Iowa, U.S.",41.55682; -90.603948,"Davenport, Iowa",Julia Michaels
 368,Deftones,"Sacramento, California, U.S.",38.58111; -121.49389,"Sacramento, California",Deftones
 369,Clairo,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Clairo
@@ -372,14 +369,13 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 373,Amy Winehouse,"Southgate, London, England",51.6316; -0.1265,"Southgate, London",Amy Winehouse
 374,TV Girl,"San Diego, California, U.S.",32.71500; -117.16250,San Diego,TV Girl
 375,Tanishk Bagchi,"Kolkata, West Bengal, India",22.5675; 88.37,Kolkata,Tanishk Bagchi
-376,Dave,"Tottenham, Middlesex, England",51.59750; -0.06806,Tottenham,Dave Clark (musician)
+376,Dave,"London, England",51.50722; -0.12750,London,Dave (rapper)
 377,Avril Lavigne,"Belleville, Ontario, Canada",44.167; -77.383,"Belleville, Ontario",Avril Lavigne
 378,Lost Frequencies,"Brussels, Belgium",50.84667; 4.35250,City of Brussels,Lost Frequencies
 379,Kings of Leon,"Mount Juliet, Tennessee, U.S.",36.20278; -86.51361,"Mount Juliet, Tennessee",Kings of Leon
 380,Joan Sebastian,"Juliantla, Guerrero, Mexico",18.317; -99.867,Juliantla,Joan Sebastian
 381,Alejandro Fernández,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Alejandro Fernández
 382,Glass Animals,"Oxford, England",51.75194; -1.25778,Oxford,Glass Animals
-383,Sachin-Jigar,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Sachin–Jigar
 384,Fetty Wap,"Paterson, New Jersey, U.S.",40.91667; -74.17222,"Paterson, New Jersey",Fetty Wap
 385,NAV,"Toronto, Ontario, Canada",43.65250; -79.38167,Toronto,Nav (rapper)
 386,Jack Johnson,"North Shore, Oahu, Hawaii, U.S.",21.6197; -158.0856,North Shore (Oʻahu),Jack Johnson (musician)
@@ -409,7 +405,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 411,Vicente Fernández,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Vicente Fernández
 412,Three Days Grace,"Norwood, Ontario, Canada",44.35306; -78.01833,Asphodel–Norwood,Three Days Grace
 413,Aerosmith,"Boston, Massachusetts, U.S.",42.36028; -71.05778,Boston,Aerosmith
-414,Bee Gees,,,,Bee Gees
+414,Bee Gees,"Manchester, England",53.47944; -2.24528,Manchester,Robin Gibb
 415,Udit Narayan,"Baisi, Supaul district, Bihar, India",25.9300; 86.2500,Supaul district,Udit Narayan
 416,Piso 21,"Medellín, Colombia",6.23083; -75.59056,Medellín,Piso 21
 417,Rod Wave,"St. Petersburg, Florida, U.S.",27.82222; -82.67056,"St. Petersburg, Florida",Rod Wave
@@ -444,7 +440,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 446,Mumford & Sons,"London, England",51.50722; -0.12750,London,Mumford & Sons
 447,Kumaar,"New Delhi, India",28.6139; 77.2089,New Delhi,Sachin Gupta (musician)
 448,Pearl Jam,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Pearl Jam
-449,Zion,South Korea,36; 128,South Korea,Zion.T
+449,Zion,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Zion & Lennox
 450,Ryan Castro,"Bello, Antioquia, Colombia",6.333; -75.567,"Bello, Antioquia",Ryan Castro
 451,Nelly Furtado,"Victoria, British Columbia, Canada",48.42833; -123.36472,"Victoria, British Columbia",Nelly Furtado
 452,Wesley Safadão,"Fortaleza, Ceará, Brazil",-3.72750; -38.52750,Fortaleza,Wesley Safadão
@@ -475,7 +471,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 477,Five Finger Death Punch,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,Five Finger Death Punch
 478,Kane Brown,"Chattanooga, Tennessee, U.S.",35.04583; -85.30944,"Chattanooga, Tennessee",Kane Brown
 479,Laufey,"Reykjavík, Iceland",64.14583; -21.94250,Reykjavík,Laufey (singer)
-480,Grupo Menos É Mais,"Gama, Federal District, Brazil",-16.01944; -48.06694,"Gama, Federal District",Menos É Mais
+480,Grupo Menos É Mais,"São Paulo, Brazil",-22.07; -48.4336,São Paulo (state),Dominó
 481,Nicki Nicole,"Rosario, Santa Fe, Argentina",-32.95750; -60.63944,Rosario,Nicki Nicole
 482,Moneybagg Yo,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",Moneybagg Yo
 483,Magenta,"Wales, UK",52.3; -3.8,Wales,Magenta (Welsh band)
@@ -495,3 +491,7 @@ Artist ID,Artist Name,Birthplace,Coordinates,Coordinates Source,Wikipedia Page
 497,Limp Bizkit,"Jacksonville, Florida, U.S.",30.32611; -81.65806,"Jacksonville, Florida",Limp Bizkit
 498,Korn,"Bakersfield, California, U.S.",35.3733; -119.0189,"Bakersfield, California",Korn
 499,Omar Courtz,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Omar Courtz
+73,Pitbull,"Miami, Florida, U.S.",,,Pitbull (rapper)
+158,Duki,"Almagro, Buenos Aires, Argentina",,,Duki (rapper)
+314,La Arrolladora Banda El Limón De Rene Camacho,,,,
+383,Sachin-Jigar,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Sachin–Jigar

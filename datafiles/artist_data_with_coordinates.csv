@@ -46,7 +46,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 44,Myke Towers,Male,United States,Spanish,Reggaeton,Solo,2016,33620.7,14022.5,19614.7,9406.6,24214.1,2026-07-01,2026,True,"Río Piedras, Puerto Rico",18.39556; -66.04583,"Río Piedras, Puerto Rico",Myke Towers
 45,Linkin Park,Mixed/Unknown,United States,English,Rock,Group,2000,33224.7,31426.6,1798.1,30151.2,3073.5,2026-07-01,2026,True,"Agoura Hills, California, U.S.",34.15333; -118.76167,"Agoura Hills, California",Linkin Park
 46,Peso Pluma,Male,Mexico,Spanish,Regional Mexican,Solo,2020,33179.8,18699.1,14501.2,3938.3,29241.5,2026-07-01,2026,True,"Zapopan, Jalisco, Mexico",20.717; -103.400,Zapopan,Peso Pluma
-47,J. Cole,Male,United States,English,Hip-Hop,Solo,2007,32200.9,24334.7,7876.1,18999.5,13201.4,2026-07-01,2026,True,"Frankfurt, West Germany",,,J. Cole
+47,J. Cole,Male,United States,English,Hip-Hop,Solo,2007,32200.9,24334.7,7876.1,18999.5,13201.4,2026-07-01,2026,True,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,J. Cole
 48,Lil Uzi Vert,Male,United States,English,Hip-Hop,Solo,2014,32115.9,21117.5,11006.6,16803.2,15312.7,2026-07-01,2026,True,"Philadelphia, Pennsylvania, US",39.9528; -75.1636,Philadelphia,Lil Uzi Vert
 49,Sia,Female,Australia,English,Pop,Solo,1997,31642.1,21063.2,10588.2,15741.1,15901.0,2026-07-01,2026,True,"Adelaide, South Australia",-34.92750; 138.60000,Adelaide,Sia
 50,Doja Cat,Female,United States,English,Pop,Solo,2012,31214.3,25574.2,5650.9,18797.1,12417.2,2026-07-01,2026,True,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Doja Cat
@@ -207,18 +207,18 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 205,Christian Nodal,Male,Mexico,Spanish,Regional Mexican,Solo,2016,13503.4,9602.3,3932.5,8044.7,5458.7,2026-07-01,2026,True,"Caborca, Sonora, Mexico",30.717; -112.150,Caborca,Christian Nodal
 206,Brent Faiyaz,Male,United States,English,R&B,Solo,2013,13490.4,9955.4,3540.8,8582.9,4907.5,2026-07-01,2026,True,"Columbia, Maryland, U.S.",39.20361; -76.85694,"Columbia, Maryland",Brent Faiyaz
 207,Martin Garrix,Male,Netherlands,English,EDM,Solo,2012,13468.7,12222.3,1249.7,1202.8,12265.9,2026-07-01,2026,True,"Amstelveen, Netherlands",52.300; 4.850,Amstelveen,Martin Garrix
-208,Banda MS de Sergio Lizárraga,Male,Mexico,Spanish,Regional Mexican,Group,2003,13433.6,12366.7,1072.9,11154.7,2278.9,2026-07-01,2026,True,"Mazatlán, Sinaloa, México",23.217; -106.417,Mazatlán,Banda MS
+208,Banda MS de Sergio Lizárraga,Male,Mexico,Spanish,Regional Mexican,Group,2003,13433.6,12366.7,1072.9,11154.7,2278.9,2026-07-01,2026,True,"San Bernardino, California, U.S.",34.10417; -117.29222,"San Bernardino, California",Fuerza Regida
 209,Pink Floyd,Male,United Kingdom,English,Rock,Group,1967,13404.2,11623.7,1790.5,13400.7,3.5,2026-07-01,2026,True,"London, England",51.50722; -0.12750,London,Pink Floyd
 210,mgk,Male,United States,English,Hip-Hop,Solo,2006,13398.3,13409.8,0.0,4665.5,8732.8,2026-07-01,2026,True,"Houston, Texas, U.S.",29.75667; -95.36528,Houston,MGK
 211,Wisin & Yandel,Male,United States,Spanish,Reggaeton,Group,1998,13323.2,8971.1,4360.5,5734.4,7588.8,2026-07-01,2026,True,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin & Yandel
 212,Dr. Dre,Male,United States,English,Hip-Hop,Solo,1984,13320.3,8568.7,4751.5999999999985,464.4,12855.9,2026-07-01,2026,True,"Compton, California, U.S.",33.89667; -118.22500,"Compton, California",Dr. Dre
-213,Mora,Male,United States,Spanish,Reggaeton,Solo,2017,13291.0,10113.7,3183.3,4068.1,9222.9,2026-07-01,2026,True,"Cali, Colombia",3.42056; -76.52222,Cali,César Mora
+213,Mora,Male,United States,Spanish,Reggaeton,Solo,2017,13291.0,10113.7,3183.3,4068.1,9222.9,2026-07-01,2026,True,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Mora (singer)
 214,Cigarettes After Sex,Mixed/Unknown,United States,English,Alternative,Group,2008,13287.0,13294.9,0.0,13287.0,0.0,2026-07-01,2026,True,"El Paso, Texas, U.S.",31.75917; -106.48861,"El Paso, Texas",Cigarettes After Sex
 215,Childish Gambino,Male,United States,English,Hip-Hop,Solo,2008,13281.8,12309.2,978.1,11171.3,2110.5,2026-07-01,2026,True,"Edwards Air Force Base, California, U.S.",34.90556; -117.88361,Edwards Air Force Base,Donald Glover
 216,Wisin,Male,United States,Spanish,Reggaeton,Solo,2000,13273.4,4702.2,8580.5,575.4,12698.0,2026-07-01,2026,True,"Cayey, Puerto Rico",18.11167; -66.16583,"Cayey, Puerto Rico",Wisin
 217,Major Lazer,Mixed/Unknown,United States,English,EDM,Group,2009,13220.4,11619.7,1604.0,45.4,13175.0,2026-07-01,2026,True,"Los Angeles, California, U.S.",34.050; -118.250,Los Angeles,Major Lazer
 218,John Mayer,Male,United States,English,Pop,Solo,1999,13208.3,12134.4,1076.8,11821.4,1386.9,2026-07-01,2026,True,"Bridgeport, Connecticut, U.S.",41.18639; -73.19556,"Bridgeport, Connecticut",John Mayer
-219,Miguel,Male,United States,English,R&B,Solo,2010,13065.7,7612.4,5460.1,5541.7,7524.0,2026-07-01,2026,True,"Oakland, California, US",37.80444; -122.27083,"Oakland, California",Roberto Miguel
+219,Miguel,Male,United States,English,R&B,Solo,2010,13065.7,7612.4,5460.1,5541.7,7524.0,2026-07-01,2026,True,"Lynwood, California, U.S.",33.92472; -118.20194,"Lynwood, California",Miguel (singer)
 220,Lil Nas X,Male,United States,English,Hip-Hop,Solo,2018,13039.8,12982.3,59.7,7413.1,5626.7,2026-07-01,2026,True,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Lil Nas X
 221,System Of A Down,Male,United States,English,Metal,Group,1998,13009.4,13017.1,0.0,12963.5,45.9,2026-07-01,2026,True,"Glendale, California, U.S.",34.14611; -118.25500,"Glendale, California",System of a Down
 222,Logic,Male,United States,English,Hip-Hop,Solo,2009,12994.4,12999.7,0.0,5593.4,7401.0,2026-07-01,2026,True,"Rockville, Maryland, U.S.",39.08000; -77.14278,"Rockville, Maryland",Logic (rapper)
@@ -255,7 +255,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 253,Meghan Trainor,Female,United States,English,Pop,Solo,2009,11817.1,9731.6,2088.0,7684.3,4132.8,2026-07-01,2026,True,"Nantucket, Massachusetts, U.S.",41.28278; -70.09944,Nantucket,Meghan Trainor
 254,Lil Tecca,Male,United States,English,Hip-Hop,Solo,2017,11783.3,10687.5,1099.4,8809.8,2973.5,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,Lil Tecca
 255,Lorde,Female,New Zealand,English,Pop,Solo,2012,11721.0,11036.0,689.0,10605.6,1115.4,2026-07-01,2026,True,"Takapuna, Auckland, New Zealand",-36.787; 174.772,Takapuna,Lorde
-256,MC Ryan SP,Male,Brazil,Portuguese,Hip-Hop,Solo,2019,11715.1,1404.1,10305.2,7.7,11707.4,2026-07-01,2026,True,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Kevin
+256,MC Ryan SP,Male,Brazil,Portuguese,Hip-Hop,Solo,2019,11715.1,1404.1,10305.2,7.7,11707.4,2026-07-01,2026,True,"São Paulo, Brazil",-23.550; -46.633,São Paulo,MC Hariel
 257,Chris Stapleton,Male,United States,English,Country,Solo,2015,11678.7,9802.2,1883.1,9721.8,1956.9,2026-07-01,2026,True,"Lexington, Kentucky, U.S.",38.04639; -84.49694,"Lexington, Kentucky",Chris Stapleton
 258,French Montana,Male,Morocco,English,Hip-Hop,Solo,2002,11640.6,6067.8,5576.2,325.2,11315.4,2026-07-01,2026,True,"Casablanca, Morocco",33.533; -7.583,Casablanca,French Montana
 259,Melanie Martinez,Female,United States,English,Pop,Solo,2014,11632.9,11637.4,0.0,11489.7,143.2,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,Melanie Martinez
@@ -282,7 +282,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 280,The Notorious B.I.G.,Male,United States,English,Hip-Hop,Solo,1993,10968.8,5006.4,5977.1,7034.7,3934.1,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,The Notorious B.I.G.
 281,Mitski,Female,Japan,English,Alternative,Solo,2012,10939.4,9358.8,1614.9,10795.1,144.3,2026-07-01,2026,True,"Mie Prefecture, Japan",34.700; 136.500,Mie Prefecture,Mitski
 282,Tainy,Male,United States,Spanish,Reggaeton,Solo,2006,10933.4,10905.7,38.0,8.1,10925.3,2026-07-01,2026,True,"San Juan, Puerto Rico",18.40639; -66.06389,"San Juan, Puerto Rico",Tainy
-283,Zé Neto & Cristiano,Male,Brazil,Portuguese,Sertanejo,Group,2011,10914.2,9203.4,1721.9,8573.2,2341.0,2026-07-01,2026,True,"Goiânia, Goiás, Brazil",-16.667; -49.250,Goiânia,Cristiano Araújo
+283,Zé Neto & Cristiano,Male,Brazil,Portuguese,Sertanejo,Group,2011,10914.2,9203.4,1721.9,8573.2,2341.0,2026-07-01,2026,True,"Rio de Janeiro, Brazil",-22.91111; -43.20556,Rio de Janeiro,Anitta (singer)
 284,Rammstein,Male,Germany,German,Metal,Group,1995,10902.6,10910.3,0.0,10773.4,129.2,2026-07-01,2026,True,"Berlin, Germany",52.52000; 13.40500,Berlin,Rammstein
 285,Labrinth,Male,United Kingdom,English,Pop,Solo,2010,10783.2,7412.3,3373.2,5819.8,4963.4,2026-07-01,2026,True,"Hackney, London, England",51.55000; -0.05833,London Borough of Hackney,Labrinth
 286,Chencho Corleone,Male,United States,Spanish,Reggaeton,Solo,1999,10776.2,10712.300000000001,63.9,291.9,10484.3,2026-07-01,2026,True,"Guayama, Puerto Rico",17.97417; -66.11000,"Guayama, Puerto Rico",Chencho Corleone
@@ -311,7 +311,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 309,Meek Mill,Male,United States,English,Hip-Hop,Solo,2003,10231.2,7551.1,2685.0,2118.4,8112.8,2026-07-01,2026,True,"Philadelphia, Pennsylvania, U.S.",39.9528; -75.1636,Philadelphia,Meek Mill
 310,My Chemical Romance,Male,United States,English,Rock,Group,2002,10180.2,10185.8,0.0,10132.8,47.4,2026-07-01,2026,True,"New Jersey, U.S.",40.0; -74.5,New Jersey,My Chemical Romance
 311,Alessia Cara,Female,Canada,English,Pop,Solo,2015,10179.3,6431.1,3750.4,5420.2,4759.1,2026-07-01,2026,True,"Mississauga, Ontario, Canada",43.600; -79.650,Mississauga,Alessia Cara
-312,Vishal-Shekhar,Male,India,Hindi,Filmi,Group,1999,10165.0,8858.9,1312.6,6.7,10158.3,2026-07-01,2026,True,"Mumbai, Maharashtra, India",19.07611; 72.87750,Mumbai,Vishal–Shekhar
+312,Vishal-Shekhar,Male,India,Hindi,Filmi,Group,1999,10165.0,8858.9,1312.6,6.7,10158.3,2026-07-01,2026,True,"Bhuj, Kutch district, Gujarat, India",23.25; 69.67,Bhuj,Shekhar Ravjiani
 313,Paulo Londra,Male,Argentina,Spanish,Hip-Hop,Solo,2017,10160.5,8082.0,2081.7,6415.1,3745.4,2026-07-01,2026,True,"Córdoba, Argentina",-31.417; -64.183,"Córdoba, Argentina",Paulo Londra
 314,La Arrolladora Banda El Limón De Rene Camacho,Male,Mexico,Spanish,Regional Mexican,Group,1997,10147.9,10065.9,89.1,9956.8,191.1,2026-07-01,2026,True,,,,
 315,Yeat,Male,United States,English,Hip-Hop,Solo,2015,10141.7,9084.2,1067.9,7696.5,2445.2,2026-07-01,2026,True,"Irvine, California, U.S.",33.66944; -117.82306,"Irvine, California",Yeat
@@ -339,7 +339,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 337,Oscar Maydon,Male,Mexico,Spanish,Latin,Solo,2020,9609.0,5573.7,4061.0,436.8,9172.2,2026-07-01,2026,True,"Mexicali, Baja California, Mexico",32.66333; -115.46778,Mexicali,Óscar Maydon
 338,Anderson .Paak,Male,United States,English,R&B,Solo,2014,9513.7,9454.3,63.4,1289.2,8224.5,2026-07-01,2026,True,"Oxnard, California, U.S.",34.19139; -119.18250,"Oxnard, California",Anderson .Paak
 339,Chase Atlantic,Male,Australia,English,R&B,Group,2014,9513.0,9329.3,185.8,8793.0,720.0,2026-07-01,2026,True,"Cairns, Queensland, Australia",-16.92; 145.78,Cairns,Chase Atlantic
-340,Julión Álvarez y su Norteño Banda,Male,Mexico,Spanish,Regional Mexican,Group,2007,9503.3,2467.8,7045.9,9278.4,224.9,2026-07-01,2026,True,"La Concordia, Chiapas, Mexico",16.117; -92.683,"La Concordia, Chiapas",Julión Álvarez
+340,Julión Álvarez y su Norteño Banda,Male,Mexico,Spanish,Regional Mexican,Group,2007,9503.3,2467.8,7045.9,9278.4,224.9,2026-07-01,2026,True,"Guamúchil, Sinaloa",25.46389; -108.07944,Guamúchil,Joss Favela
 341,Prince Royce,Male,United States,Spanish,Bachata,Solo,2010,9495.2,6483.6,3011.7,4320.4,5174.8,2026-07-01,2026,True,"New York City, U.S.",40.7128; -74.0061,New York City,Prince Royce
 342,Bastille,Male,United Kingdom,English,Alternative,Group,2010,9439.9,4498.2,4948.6,5621.4,3818.5,2026-07-01,2026,True,"London, England",51.50722; -0.12750,London,Bastille (band)
 343,Sfera Ebbasta,Male,Italy,Italian,Hip-Hop,Solo,2011,9437.3,6110.3,3331.7,2399.2,7038.1,2026-07-01,2026,True,"Sesto San Giovanni, Lombardy, Italy",45.533; 9.233,Sesto San Giovanni,Sfera Ebbasta
@@ -365,7 +365,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 363,Bruce Springsteen,Male,United States,English,Rock,Solo,1973,8927.6,8741.2,189.7,8713.3,214.3,2026-07-01,2026,True,"Long Branch, New Jersey, U.S.",40.295372; -73.989899,"Long Branch, New Jersey",Bruce Springsteen
 364,Alfredo Olivas,Male,Mexico,Spanish,Regional Mexican,Solo,2011,8916.0,8080.0,844.9,7975.8,940.2,2026-07-01,2026,True,"Ciudad Obregón, Sonora, Mexico",27.49389; -109.93889,Ciudad Obregón,Alfredo Olivas
 365,Jonas Brothers,Male,United States,English,Pop,Group,2006,8909.9,6844.4,2067.7,6517.9,2392.0,2026-07-01,2026,True,"Wyckoff, New Jersey, U.S.",40.999093; -74.168849,"Wyckoff, New Jersey",Jonas Brothers
-366,Hans Zimmer,Male,Germany,German,Soundtrack,Solo,1977,8906.9,8155.5,751.4,5041.5,3865.4,2026-07-01,2026,True,"Frankfurt, West Germany",,,Hans Zimmer
+366,Hans Zimmer,Male,Germany,German,Soundtrack,Solo,1977,8906.9,8155.5,751.4,5041.5,3865.4,2026-07-01,2026,True,"Frankfurt, West Germany",50.11056; 8.68222,Frankfurt,Hans Zimmer
 367,Julia Michaels,Female,United States,English,Pop,Solo,2010,8899.6,4219.1,4681.7,2876.3,6023.3,2026-07-01,2026,True,"Davenport, Iowa, U.S.",41.55682; -90.603948,"Davenport, Iowa",Julia Michaels
 368,Deftones,Male,United States,English,Metal,Group,1995,8848.3,8855.1,0.0,8823.4,24.899999999999636,2026-07-01,2026,True,"Sacramento, California, U.S.",38.58111; -121.49389,"Sacramento, California",Deftones
 369,Clairo,Female,United States,English,Pop,Solo,2012,8831.0,6995.1,1840.3,6603.2,2227.8,2026-07-01,2026,True,"Atlanta, Georgia, U.S.",33.74889; -84.39000,Atlanta,Clairo
@@ -375,7 +375,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 373,Amy Winehouse,Female,United Kingdom,English,Soul,Solo,2003,8780.4,8238.2,547.7,7557.9,1222.5,2026-07-01,2026,True,"Southgate, London, England",51.6316; -0.1265,"Southgate, London",Amy Winehouse
 374,TV Girl,Male,United States,English,Pop,Group,2010,8779.9,7850.9,932.8,8155.1,624.8,2026-07-01,2026,True,"San Diego, California, U.S.",32.71500; -117.16250,San Diego,TV Girl
 375,Tanishk Bagchi,Male,India,Hindi,Filmi,Solo,2015,8733.0,2987.7,5745.3,6.8,8726.2,2026-07-01,2026,True,"Kolkata, West Bengal, India",22.5675; 88.37,Kolkata,Tanishk Bagchi
-376,Dave,Male,United Kingdom,English,Hip-Hop,Solo,2015,8715.2,7648.8,1071.6,2526.7,6188.5,2026-07-01,2026,True,"Tottenham, Middlesex, England",51.59750; -0.06806,Tottenham,Dave Clark (musician)
+376,Dave,Male,United Kingdom,English,Hip-Hop,Solo,2015,8715.2,7648.8,1071.6,2526.7,6188.5,2026-07-01,2026,True,"London, England",51.50722; -0.12750,London,Dave (rapper)
 377,Avril Lavigne,Female,Canada,English,Pop,Solo,2002,8706.4,8477.3,233.0,8083.8,622.6,2026-07-01,2026,True,"Belleville, Ontario, Canada",44.167; -77.383,"Belleville, Ontario",Avril Lavigne
 378,Lost Frequencies,Male,Belgium,English,EDM,Solo,2014,8699.2,8316.2,386.2,1923.6,6775.6,2026-07-01,2026,True,"Brussels, Belgium",50.84667; 4.35250,City of Brussels,Lost Frequencies
 379,Kings of Leon,Male,United States,English,Rock,Group,2003,8647.8,8598.1,54.0,8555.2,92.6,2026-07-01,2026,True,"Mount Juliet, Tennessee, U.S.",36.20278; -86.51361,"Mount Juliet, Tennessee",Kings of Leon
@@ -413,7 +413,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 411,Vicente Fernández,Male,Mexico,Spanish,Regional Mexican,Solo,1966,8205.4,8009.0,204.5,7878.1,327.3,2026-07-01,2026,True,"Guadalajara, Jalisco, Mexico",20.67667; -103.34750,Guadalajara,Vicente Fernández
 412,Three Days Grace,Male,Canada,English,Rock,Group,2003,8203.0,7983.1,224.9,7947.8,255.2,2026-07-01,2026,True,"Norwood, Ontario, Canada",44.35306; -78.01833,Asphodel–Norwood,Three Days Grace
 413,Aerosmith,Mixed/Unknown,United States,English,Rock,Group,1973,8200.1,7224.1,979.3,7171.3,1028.8,2026-07-01,2026,True,"Boston, Massachusetts, U.S.",42.36028; -71.05778,Boston,Aerosmith
-414,Bee Gees,Male,United Kingdom,English,Pop,Group,1963,8197.2,8080.4,120.7,7892.6,304.6,2026-07-01,2026,True,,,,Bee Gees
+414,Bee Gees,Male,United Kingdom,English,Pop,Group,1963,8197.2,8080.4,120.7,7892.6,304.6,2026-07-01,2026,True,"Manchester, England",53.47944; -2.24528,Manchester,Robin Gibb
 415,Udit Narayan,Male,Nepal,Hindi,Filmi,Solo,1980,8186.9,3408.5,4789.5,515.9,7671.0,2026-07-01,2026,True,"Baisi, Supaul district, Bihar, India",25.9300; 86.2500,Supaul district,Udit Narayan
 416,Piso 21,Male,Colombia,Spanish,Latin,Group,2012,8164.9,7391.5,775.8,1621.1,6543.8,2026-07-01,2026,True,"Medellín, Colombia",6.23083; -75.59056,Medellín,Piso 21
 417,Rod Wave,Male,United States,English,Hip-Hop,Solo,2015,8148.0,7808.0,340.0,6616.8,1531.2,2026-07-01,2026,True,"St. Petersburg, Florida, U.S.",27.82222; -82.67056,"St. Petersburg, Florida",Rod Wave
@@ -448,7 +448,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 446,Mumford & Sons,Male,United Kingdom,English,Rock,Group,2009,7713.9,7713.9,0.0,7200.6,513.3,2026-07-01,2026,True,"London, England",51.50722; -0.12750,London,Mumford & Sons
 447,Kumaar,Male,India,Hindi,Pop,Solo,1999,7689.5,107.1,7598.6,0.0,7689.5,2026-07-01,2026,True,"New Delhi, India",28.6139; 77.2089,New Delhi,Sachin Gupta (musician)
 448,Pearl Jam,Male,United States,English,Rock,Group,1991,7673.1,7673.1,0.0,7659.2,13.9,2026-07-01,2026,True,"Seattle, Washington, U.S.",47.60389; -122.33000,Seattle,Pearl Jam
-449,Zion,Male,United States,Spanish,Reggaeton,Solo,2004,7661.6,1713.9,5947.7,560.9,7100.7,2026-07-01,2026,True,South Korea,36; 128,South Korea,Zion.T
+449,Zion,Male,United States,Spanish,Reggaeton,Solo,2004,7661.6,1713.9,5947.7,560.9,7100.7,2026-07-01,2026,True,"Carolina, Puerto Rico",18.40611; -65.96722,"Carolina, Puerto Rico",Zion & Lennox
 450,Ryan Castro,Male,Colombia,Spanish,Reggaeton,Solo,2017,7645.2,4203.6,3448.5,1809.6,5835.6,2026-07-01,2026,True,"Bello, Antioquia, Colombia",6.333; -75.567,"Bello, Antioquia",Ryan Castro
 451,Nelly Furtado,Female,Canada,English,Pop,Solo,2000,7628.1,6657.6,974.8,3569.0,4059.1,2026-07-01,2026,True,"Victoria, British Columbia, Canada",48.42833; -123.36472,"Victoria, British Columbia",Nelly Furtado
 452,Wesley Safadão,Male,Brazil,Portuguese,Latin,Solo,2003,7618.8,5257.8,2361.0,2908.3,4710.5,2026-07-01,2026,True,"Fortaleza, Ceará, Brazil",-3.72750; -38.52750,Fortaleza,Wesley Safadão
@@ -479,7 +479,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 477,Five Finger Death Punch,Male,United States,English,Metal,Group,2007,7326.6,1671.1,5664.1,6816.6,510.0,2026-07-01,2026,True,"Las Vegas, Nevada, U.S.",36.16917; -115.14056,Las Vegas,Five Finger Death Punch
 478,Kane Brown,Male,United States,English,Country,Solo,2014,7313.2,7318.3,8.3,2901.6,4411.6,2025-07-01,2026,True,"Chattanooga, Tennessee, U.S.",35.04583; -85.30944,"Chattanooga, Tennessee",Kane Brown
 479,Laufey,Female,Iceland,English,Pop,Solo,2020,7286.8,4703.7,2609.5,6083.2,1203.6,2026-07-01,2026,True,"Reykjavík, Iceland",64.14583; -21.94250,Reykjavík,Laufey (singer)
-480,Grupo Menos É Mais,Male,Brazil,Portuguese,Latin,Group,2016,7277.6,6836.9,455.9,3003.0,4274.6,2025-07-01,2026,True,"Gama, Federal District, Brazil",-16.01944; -48.06694,"Gama, Federal District",Menos É Mais
+480,Grupo Menos É Mais,Male,Brazil,Portuguese,Latin,Group,2016,7277.6,6836.9,455.9,3003.0,4274.6,2025-07-01,2026,True,"São Paulo, Brazil",-22.07; -48.4336,São Paulo (state),Dominó
 481,Nicki Nicole,Female,Argentina,Spanish,Latin,Solo,2019,7256.2,2470.4,4785.8,976.1,6280.1,2026-07-01,2026,True,"Rosario, Santa Fe, Argentina",-32.95750; -60.63944,Rosario,Nicki Nicole
 482,Moneybagg Yo,Male,United States,English,Hip-Hop,Solo,2012,7252.1,4583.7,2668.4,2499.0,4753.1,2026-07-01,2026,True,"Memphis, Tennessee, U.S.",35.14611; -90.05194,"Memphis, Tennessee",Moneybagg Yo
 483,Magenta,Female,Italy,Italian,Pop,Solo,1997,7239.7,0.0,7239.7,0.0,7239.7,2026-07-01,2026,True,"Wales, UK",52.3; -3.8,Wales,Magenta (Welsh band)
