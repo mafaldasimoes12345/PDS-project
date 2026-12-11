@@ -55,7 +55,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 53,Young Thug,Male,United States,English,Hip-Hop,Solo,2011,30933.8,10464.2,20472.3,2792.1,28141.7,2026-07-01,2026,True
 54,Farruko,Male,United States,Spanish,Reggaeton,Solo,2009,29775.3,8548.7,21237.2,4615.9,25159.4,2026-07-01,2026,True
 55,Shawn Mendes,Male,Canada,English,Pop,Solo,2014,29471.1,28781.0,699.0,22074.9,7396.2,2026-07-01,2026,True
-56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29462.8,-13.799999999999272,29449.0,0.0,2026-07-01,2026,True
+56,Harry Styles,Male,United Kingdom,English,Pop,Solo,2010,29449.0,29462.8,0.0,29449.0,0.0,2026-07-01,2026,True
 57,Queen,Male,United Kingdom,English,Rock,Group,1973,29370.0,29307.6,70.8,26931.7,2438.3,2026-07-01,2026,True
 58,Sam Smith,Male,United Kingdom,English,Pop,Solo,2012,29197.2,24125.8,5078.3,17995.2,11202.0,2026-07-01,2026,True
 59,One Direction,Mixed/Unknown,United Kingdom,English,Pop,Group,2011,28889.5,28898.2,0.0,28801.9,87.6,2026-07-01,2026,True
@@ -277,7 +277,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 275,Christina Aguilera,Female,United States,English,Pop,Solo,1999,11060.5,6055.9,5004.6,4661.1,6399.4,2026-07-01,2026,True
 276,Slipknot,Male,United States,English,Metal,Group,1999,11051.4,11056.2,0.0,11051.4,0.0,2026-07-01,2026,True
 277,Irshad Kamil,Male,India,Hindi,Filmi,Solo,2004,11014.9,5793.9,5236.3,0.0,11014.9,2026-07-01,2026,True
-278,Little Mix,Female,United Kingdom,English,Pop,Group,2011,10985.7,0.0,11024.9,6916.9,4068.8,2026-07-01,2026,True
+278,Little Mix,Female,United Kingdom,English,Pop,Group,2011,10985.7,11024.9,0.0,6916.9,4068.8,2026-07-01,2026,True
 279,Beéle,Male,Colombia,Spanish,Reggaeton,Solo,2019,10974.0,9511.5,1474.2,3645.8,7328.2,2026-07-01,2026,True
 280,The Notorious B.I.G.,Male,United States,English,Hip-Hop,Solo,1993,10968.8,5006.4,5977.1,7034.7,3934.1,2026-07-01,2026,True
 281,Mitski,Female,Japan,English,Alternative,Solo,2012,10939.4,9358.8,1614.9,10795.1,144.3,2026-07-01,2026,True
@@ -325,7 +325,7 @@ Artist ID,Artist Name,Sex,Country of Origin,Primary Language,Primary Genre,Artis
 323,Dalex,Male,United States,Spanish,Reggaeton,Solo,2014,9948.7,4105.3,5843.4,471.7,9477.0,2026-07-01,2026,True
 324,Nickelback,Male,Canada,English,Rock,Group,1996,9933.4,9932.9,6.1,9864.7,68.7,2026-07-01,2026,True
 325,Marc Anthony,Male,United States,Spanish,Latin,Solo,1988,9914.5,6239.0,3689.5,5931.4,3983.1,2026-07-01,2026,True
-326,Maná,Mixed/Unknown,Mexico,Spanish,Rock,Group,1987,9914.4,9921.1,-6.700000000000728,7817.7,2096.7,2026-07-01,2026,True
+326,Maná,Mixed/Unknown,Mexico,Spanish,Rock,Group,1987,9914.4,9921.1,0.0,7817.7,2096.7,2026-07-01,2026,True
 327,Led Zeppelin,Male,United Kingdom,English,Rock,Group,1969,9909.5,9912.8,0.0,9909.5,0.0,2026-07-01,2026,True
 328,Måneskin,Mixed/Unknown,Italy,Italian,Rock,Group,2017,9899.4,9883.0,20.1,9351.9,547.5,2026-07-01,2026,True
 329,Florida Georgia Line,Male,United States,English,Country,Group,2010,9869.3,6437.0,3432.3,4558.7,5310.6,2026-07-01,2026,True
