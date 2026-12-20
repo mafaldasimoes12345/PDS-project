@@ -7,15 +7,14 @@ pandas>=2.2            # used: 3.0.5
 numpy>=1.26            # used: 2.5.2
 
 # --- Visualisation ---
-matplotlib>=3.8        # used: 3.11.1
+matplotlib>=3.8        # used: 3.11.2
 seaborn>=0.13          # used: 0.13.2
-plotly>=5.24           # used: 7.1.0 (px.density_map needs 5.24 or newer)
-nbformat>=5.9          # needed by Plotly to show the charts inside Jupyter
+plotly>=5.24           # used: 6.0.0 (px.density_map needs 5.24 or newer)
 
 # --- Web scraping (section 6) ---
 requests>=2.31         # used: 2.34.2
-beautifulsoup4>=4.12   # used: 4.12.3
-selenium>=4.15         # used: 4.53.0 (Google Chrome must be installed)
+beautifulsoup4>=4.12   # used: 4.15.0
+selenium>=4.15         # used: 4.47.0 (Google Chrome must be installed)
 
 # --- Jupyter ---
 jupyter>=1.0
