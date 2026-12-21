@@ -80,7 +80,7 @@ Two rules were used to recover missing values: **Total = Solo + Collaborative** 
 **Important notes**
 * **Google Chrome must be installed.** Section 6 uses Selenium to open Chrome and search Wikipedia (the driver is downloaded automatically by Selenium).
 * **Internet access is needed** for the scraping (section 6) and for the background of the maps.
-* **The scraping is resumable.** The results are saved in `datafiles/artist_data_with_coordinates.csv` (a checkpoint every 25 artists). When the notebook runs again, only the artists that still have no coordinates are searched, so the full scraping is not repeated.
+* **The scraping is resumable.** The results are saved in `datafiles/artist_data_with_coordinates.csv` (a checkpoint every 25 artists), together with the outcome of every attempt in the column `Scrape stage`. When the notebook runs again, only the artists that were never searched are scraped; artists that were searched and not found are recorded and not searched again. Set `RUN_SCRAPING = True` to scrape everyone again.
 * The **exact version of every package** is printed in section 0.
 
 ---
