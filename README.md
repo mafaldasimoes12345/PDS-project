@@ -145,7 +145,7 @@ Result: `artist_streams_clean.csv` with **500 rows and no missing values**.
 ## Main conclusions
 
 1. **Streaming success is very concentrated:** the top 50 artists (10%) have 30.6% of the streams, and artists from the United States have 57%.
-2. **The profile does not decide the volume:** knowing the genre, type and era of an artist barely improves the prediction of their streams (85% vs 83% of the artists between half and double of the prediction). Inside the top 500, success depends on things that are not in the data (hit songs, marketing, timing).
+2. **The profile does not decide the volume:** knowing the genre, type and era of an artist does not improve the prediction of their streams (81% vs 83% of the artists between half and double of the prediction, each artist predicted only from the other artists). Inside the top 500, success depends on things that are not in the data (hit songs, marketing, timing).
 3. **The era matters more than the career length:** older and newer artists have similar totals, but streaming-era artists collect streams **1.7× faster**.
 4. **There are four ways of being a top artist:** *Global Superstars*, *Collaboration-Driven*, *Solo Hitmakers* and *Catalogue Legends*.
 5. **Collaborating is a style, not a formula:** the % of collaborative streams is not related to total streams, but it changes a lot between genres, and the biggest stars combine solo hits with collaborations.
