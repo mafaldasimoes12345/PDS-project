@@ -1,6 +1,6 @@
-# Python >= 3.11 (the project was developed with Python 3.13)
+# Python >= 3.11 (our the project was developed with Python 3.13)
 # Install everything with:  pip install -r requirements.txt
-# The comment on each line shows the version used by the group.
+# The comment on each line shows the version used by our group.
 
 # --- Data analysis ---
 pandas>=2.2            # used: 3.0.5
@@ -9,7 +9,7 @@ numpy>=1.26            # used: 2.5.2
 # --- Visualisation ---
 matplotlib>=3.8        # used: 3.11.2
 seaborn>=0.13          # used: 0.13.2
-plotly>=5.24           # used: 6.0.0 (px.density_map needs 5.24 or newer)
+plotly>=5.24           # used: 6.0.0
 
 # --- Web scraping (section 6) ---
 requests>=2.31         # used: 2.34.2
